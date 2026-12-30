@@ -59,4 +59,4 @@ Findings must be traceable to the published source. A finding without a figure o
 
 ---
 
-Part of the [SEAT Assessment](https://github.com/jason-hoenich/seat-assessment) framework. CC BY-ND 4.0.
+Part of the [SEAT Assessment](https://github.com/jason-hoenich/seat-assessment) framework. CC BY 4.0.

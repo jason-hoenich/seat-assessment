@@ -57,4 +57,4 @@ The third-party headline (third-party involvement reached 48% of breaches, up fr
 
 ---
 
-Part of the [SEAT Assessment](https://github.com/jason-hoenich/seat-assessment) research sources. CC BY-ND 4.0.
+Part of the [SEAT Assessment](https://github.com/jason-hoenich/seat-assessment) research sources. CC BY 4.0.

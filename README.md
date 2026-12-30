@@ -47,7 +47,7 @@ Working from URLs instead of a clone? Point your assistant at `AGENTS.md`, `asse
 | `research/index.json` | All research sources in machine-readable form |
 | `framework/` | The SEAT Security Awareness Maturity Framework v1.0 |
 | `SECURITY.md` | Canonical sources, tamper guidance, and how to pin a commit |
-| `LICENSE` | CC BY-ND 4.0 |
+| `LICENSE` | CC BY 4.0 |
 
 ## Compliance mapping, run locally
 
@@ -81,8 +81,4 @@ The full SEAT Security Awareness Maturity Framework v1.0 is in the `framework/` 
 
 ## License
 
-The documents in this repository are licensed under [Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0)](https://creativecommons.org/licenses/by-nd/4.0/).
-
-You can use the assessment internally, share it, and reference it with attribution. You cannot publish modified versions of the framework or instrument.
-
-Created by [Jason Hoenich](https://www.linkedin.com/in/jasonhoenich/) / [HumanRisk](https://humanrisk.com).
+The documents in this repository are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Use them, share them, adapt them and build on them, commercially too, with credit to Jason Hoenich / HumanRisk. The license does not cover the SEAT and HumanRisk names or logos. We ask that changed versions go by a different name.

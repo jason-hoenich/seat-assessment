@@ -73,4 +73,4 @@ If an adapter references one and your scoring covers the other, treat them as th
 
 ---
 
-Part of the [SEAT Assessment](https://github.com/jason-hoenich/seat-assessment) framework adapters. CC BY-ND 4.0.
+Part of the [SEAT Assessment](https://github.com/jason-hoenich/seat-assessment) framework adapters. CC BY 4.0.

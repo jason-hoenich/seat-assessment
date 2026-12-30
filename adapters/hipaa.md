@@ -61,4 +61,4 @@ This mapping is SEAT's reading of the requirements. It is not legal advice or a 
 
 ---
 
-Part of the [SEAT Assessment](https://github.com/jason-hoenich/seat-assessment) framework adapters. CC BY-ND 4.0.
+Part of the [SEAT Assessment](https://github.com/jason-hoenich/seat-assessment) framework adapters. CC BY 4.0.

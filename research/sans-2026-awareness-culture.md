@@ -52,4 +52,4 @@ The staffing figures are correlational. Programs with more FTEs score as more ma
 
 ---
 
-Part of the [SEAT Assessment](https://github.com/jason-hoenich/seat-assessment) research sources. CC BY-ND 4.0.
+Part of the [SEAT Assessment](https://github.com/jason-hoenich/seat-assessment) research sources. CC BY 4.0.

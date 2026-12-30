@@ -37,4 +37,4 @@ Found a tampered copy, an impersonating repository, or an integrity concern with
 
 ## License boundary
 
-CC BY-ND 4.0: use it internally, share it, reference it with attribution. Publishing modified versions of the instrument or framework is not permitted. This keeps every copy in circulation answerable to the same source of truth, which is a security property as much as a legal one.
+CC BY 4.0: use it, share it and adapt it with attribution. Modified copies can exist, so this repository is the only canonical version. Check a copy against it before trusting its questions, scoring or mappings.

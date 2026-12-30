@@ -69,4 +69,4 @@ Report the overall score, met/gap per requirement, any not-assessed requirements
 
 ---
 
-Part of the [SEAT Assessment](https://github.com/jason-hoenich/seat-assessment) framework adapters. CC BY-ND 4.0.
+Part of the [SEAT Assessment](https://github.com/jason-hoenich/seat-assessment) framework adapters. CC BY 4.0.

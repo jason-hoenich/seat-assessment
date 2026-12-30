@@ -62,4 +62,4 @@ The guide's chapters on threat assessment method, behavioral-health referral, la
 
 ---
 
-Part of the [SEAT Assessment](https://github.com/jason-hoenich/seat-assessment) research sources. CC BY-ND 4.0.
+Part of the [SEAT Assessment](https://github.com/jason-hoenich/seat-assessment) research sources. CC BY 4.0.
