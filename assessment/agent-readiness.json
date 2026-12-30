@@ -1,0 +1,181 @@
+{
+  "name": "SEAT Agent Readiness (optional module)",
+  "version": "0.1",
+  "rules": [
+    "Optional. Ask it only after the 21 core questions, or on its own when someone asks about AI agents.",
+    "It never changes pillar scores, the overall score, the maturity level or any framework result.",
+    "The respondent answers each question. Between two levels, record the lower one.",
+    "Score: the mean of the six answers, rounded to one decimal, on the same five level names as the core assessment. All six are required.",
+    "It measures what the program prepares people to do. It does not test any agent, and it does not assess identity, sandboxing, runtime guardrails or agent-to-agent security."
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "id": "own",
+      "title": "Inventory and ownership",
+      "text": "Do you know which AI agents people use and who owns each one?",
+      "options": [
+        {
+          "value": 1,
+          "label": "We do not know which agents are in use."
+        },
+        {
+          "value": 2,
+          "label": "We know of some agents from requests or anecdotes. Ownership is unclear."
+        },
+        {
+          "value": 3,
+          "label": "There is an approved list, and some agents have a named owner."
+        },
+        {
+          "value": 4,
+          "label": "There is a current inventory with a named owner for each agent, reviewed on a schedule."
+        },
+        {
+          "value": 5,
+          "label": "The inventory stays current, each owner reviews access, and unused agents are retired."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "id": "give",
+      "title": "Data and access",
+      "text": "Do people know what data and access they may give an agent?",
+      "options": [
+        {
+          "value": 1,
+          "label": "There is no guidance."
+        },
+        {
+          "value": 2,
+          "label": "General AI or acceptable-use wording covers it loosely."
+        },
+        {
+          "value": 3,
+          "label": "A written rule says what may be connected to an agent."
+        },
+        {
+          "value": 4,
+          "label": "The rule is specific to roles and data types, and people are trained on it."
+        },
+        {
+          "value": 5,
+          "label": "Role-specific rules are followed, checked against what agents can actually reach, and updated from what the checks find."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "id": "approve",
+      "title": "Approving actions",
+      "text": "Do people know which agent actions need their approval?",
+      "options": [
+        {
+          "value": 1,
+          "label": "There is no guidance."
+        },
+        {
+          "value": 2,
+          "label": "People are told to use judgment."
+        },
+        {
+          "value": 3,
+          "label": "There is general guidance to review before anything is sent or changed."
+        },
+        {
+          "value": 4,
+          "label": "Approval is tiered by how hard the action is to undo and whether it leaves the organization."
+        },
+        {
+          "value": 5,
+          "label": "The tiers are practiced, tested against real workflows, and adjusted when approvals are skipped or rubber-stamped."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "id": "check",
+      "title": "Instructions hidden in content",
+      "text": "Are people trained that a web page, email or document can carry instructions to an agent?",
+      "options": [
+        {
+          "value": 1,
+          "label": "This has never been covered."
+        },
+        {
+          "value": 2,
+          "label": "It has been mentioned informally."
+        },
+        {
+          "value": 3,
+          "label": "It is covered in awareness training."
+        },
+        {
+          "value": 4,
+          "label": "Roles that use agents practice it with scenarios."
+        },
+        {
+          "value": 5,
+          "label": "Practice is role-based and repeated, and results change the training."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "id": "stop",
+      "title": "Stopping and reporting",
+      "text": "Can people stop an agent that misbehaves, and report it?",
+      "options": [
+        {
+          "value": 1,
+          "label": "There is no defined way."
+        },
+        {
+          "value": 2,
+          "label": "People would ask IT and hope."
+        },
+        {
+          "value": 3,
+          "label": "The general incident channel accepts agent reports."
+        },
+        {
+          "value": 4,
+          "label": "There is a known path to stop an agent, revoke its access and report it."
+        },
+        {
+          "value": 5,
+          "label": "The path is drilled, access is revoked quickly, and reports lead to fixes."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "id": "measure",
+      "title": "Measurement",
+      "text": "What do you measure about how people use agents?",
+      "options": [
+        {
+          "value": 1,
+          "label": "Nothing."
+        },
+        {
+          "value": 2,
+          "label": "Which tools are licensed or requested."
+        },
+        {
+          "value": 3,
+          "label": "Completion of AI training."
+        },
+        {
+          "value": 4,
+          "label": "Some behavior, such as agent reports or access granted beyond the rule."
+        },
+        {
+          "value": 5,
+          "label": "Behavior is tracked over time (access granted, approvals skipped, reports, time to revoke) and drives program changes."
+        }
+      ]
+    }
+  ]
+}

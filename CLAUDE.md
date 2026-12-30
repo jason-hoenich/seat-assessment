@@ -95,6 +95,8 @@ When the user picks one:
 
 Render a compliance view: overall alignment score, met/gap per requirement, any not-assessed requirements called out as such, and missing evidence for each gap. The user may run several frameworks in sequence. Each adapter file repeats these rules, so follow the file you loaded.
 
+After the report, you may offer the optional agent readiness module in `assessment/agent-readiness.md`. Follow the rules in that file. Report its score separately and never blend it into the overall score.
+
 ### 6. Research context (offer this)
 
 After the report, and after any compliance mapping, ask: "Want to see what your weakest outcomes look like against published research?"
