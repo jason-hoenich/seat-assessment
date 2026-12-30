@@ -5007,6 +5007,305 @@
           "notAssessed": false
         }
       ]
+    },
+    {
+      "id": "hipaa",
+      "name": "HIPAA Security and Privacy Rules",
+      "description": "Mapping of SEAT outcomes to the HIPAA workforce training requirements in 45 CFR 164.308, 164.316 and 164.530, for covered entities and business associates.",
+      "version": "45 CFR Part 164",
+      "lastUpdated": "2026-12-30",
+      "officialLink": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164",
+      "file": "adapters/hipaa.md",
+      "mappings": [
+        {
+          "seatOutcomeId": "governance-documentation",
+          "outcome": "Governance Documentation",
+          "pillar": "Strategy & Governance",
+          "frameworkRef": "164.316(a), 164.316(b)(1), 164.530(j)",
+          "assuranceLevel": "Required",
+          "evidenceTypes": [
+            "Policy Document"
+          ],
+          "cadence": "Annual",
+          "notes": "Security and privacy policies, and records of required actions, are kept in writing.",
+          "weight": 4,
+          "notAssessed": false
+        },
+        {
+          "seatOutcomeId": "executive-support",
+          "outcome": "Executive Support",
+          "pillar": "Strategy & Governance",
+          "frameworkRef": "164.308(a)(2)",
+          "assuranceLevel": "Expected",
+          "evidenceTypes": [
+            "Policy Document",
+            "Other"
+          ],
+          "cadence": "Annual",
+          "notes": "A named security official is responsible for the policies the program delivers.",
+          "weight": 3,
+          "notAssessed": false
+        },
+        {
+          "seatOutcomeId": "risk-driven-assessment",
+          "outcome": "Risk Driven Assessment",
+          "pillar": "Assessment & Metrics",
+          "frameworkRef": "164.308(a)(1)(ii)(A)",
+          "assuranceLevel": "Required",
+          "evidenceTypes": [
+            "Assessment Report"
+          ],
+          "cadence": "Annual",
+          "notes": "Accurate and thorough risk analysis. Training priorities should follow from it.",
+          "weight": 5,
+          "notAssessed": false
+        },
+        {
+          "seatOutcomeId": "continuous-improvement",
+          "outcome": "Continuous Improvement",
+          "pillar": "Strategy & Governance",
+          "frameworkRef": "164.308(a)(8)",
+          "assuranceLevel": "Required",
+          "evidenceTypes": [
+            "Assessment Report",
+            "Metric Report"
+          ],
+          "cadence": "Annual",
+          "notes": "Periodic technical and nontechnical evaluation, including after operational changes.",
+          "weight": 4,
+          "notAssessed": false
+        },
+        {
+          "seatOutcomeId": "targeted-communication",
+          "outcome": "Targeted Communication",
+          "pillar": "Engagement & Culture",
+          "frameworkRef": "164.308(a)(5)(ii)(A)",
+          "assuranceLevel": "Expected",
+          "evidenceTypes": [
+            "Communication Artifact"
+          ],
+          "cadence": "Continuous",
+          "notes": "Periodic security reminders (addressable).",
+          "weight": 3,
+          "notAssessed": false
+        },
+        {
+          "seatOutcomeId": "active-participation",
+          "outcome": "Active Participation",
+          "pillar": "Engagement & Culture",
+          "frameworkRef": "164.308(a)(5)(ii)(B), 164.308(a)(6)(ii)",
+          "assuranceLevel": "Expected",
+          "evidenceTypes": [
+            "Incident Report",
+            "Training Record"
+          ],
+          "cadence": "Continuous",
+          "notes": "Workforce detects and reports malicious software and suspected incidents.",
+          "weight": 4,
+          "notAssessed": false
+        },
+        {
+          "seatOutcomeId": "relevant-tailored-training",
+          "outcome": "Relevant Tailored Training",
+          "pillar": "Training & Development",
+          "frameworkRef": "164.530(b)(1)",
+          "assuranceLevel": "Required",
+          "evidenceTypes": [
+            "Curriculum Document",
+            "Training Record"
+          ],
+          "cadence": "Annual",
+          "notes": "Train all workforce members on privacy policies as necessary and appropriate to their function.",
+          "weight": 5,
+          "notAssessed": false
+        },
+        {
+          "seatOutcomeId": "integrated-training-lifecycle",
+          "outcome": "Integrated Training Lifecycle",
+          "pillar": "Training & Development",
+          "frameworkRef": "164.530(b)(2), 164.308(a)(5)(i)",
+          "assuranceLevel": "Required",
+          "evidenceTypes": [
+            "Training Record"
+          ],
+          "cadence": "Onboarding",
+          "notes": "New workforce members are trained within a reasonable time, affected staff are retrained after material changes, and training is documented. The security program covers all staff including management.",
+          "weight": 5,
+          "notAssessed": false
+        },
+        {
+          "seatOutcomeId": "behavioral-impact",
+          "outcome": "Behavioral Impact",
+          "pillar": "Assessment & Metrics",
+          "frameworkRef": "164.308(a)(5)(ii)(B)-(D)",
+          "assuranceLevel": "Expected",
+          "evidenceTypes": [
+            "Incident Report",
+            "Simulation Results"
+          ],
+          "cadence": "Quarterly",
+          "notes": "Malicious software, log-in monitoring and password procedures show up in behavior data.",
+          "weight": 3,
+          "notAssessed": true
+        }
+      ]
+    },
+    {
+      "id": "nist-800-53",
+      "name": "NIST SP 800-53 Rev. 5 (Awareness and Training)",
+      "description": "Mapping of SEAT outcomes to the Awareness and Training (AT) control family of NIST SP 800-53 Rev. 5, the catalog behind FISMA and FedRAMP baselines.",
+      "version": "Rev. 5",
+      "lastUpdated": "2026-12-30",
+      "officialLink": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "file": "adapters/nist-800-53.md",
+      "mappings": [
+        {
+          "seatOutcomeId": "governance-documentation",
+          "outcome": "Governance Documentation",
+          "pillar": "Strategy & Governance",
+          "frameworkRef": "AT-1",
+          "assuranceLevel": "Required",
+          "evidenceTypes": [
+            "Policy Document"
+          ],
+          "cadence": "Annual",
+          "notes": "Awareness and training policy and procedures, reviewed and updated.",
+          "weight": 4,
+          "notAssessed": false
+        },
+        {
+          "seatOutcomeId": "risk-driven-assessment",
+          "outcome": "Risk Driven Assessment",
+          "pillar": "Assessment & Metrics",
+          "frameworkRef": "RA-3",
+          "assuranceLevel": "Expected",
+          "evidenceTypes": [
+            "Assessment Report"
+          ],
+          "cadence": "Annual",
+          "notes": "Risk assessment that should set training priorities.",
+          "weight": 4,
+          "notAssessed": false
+        },
+        {
+          "seatOutcomeId": "integrated-training-lifecycle",
+          "outcome": "Integrated Training Lifecycle",
+          "pillar": "Training & Development",
+          "frameworkRef": "AT-2, AT-3",
+          "assuranceLevel": "Required",
+          "evidenceTypes": [
+            "Training Record"
+          ],
+          "cadence": "Onboarding",
+          "notes": "Literacy and role-based training at onboarding or before access, periodically, and after system changes.",
+          "weight": 5,
+          "notAssessed": false
+        },
+        {
+          "seatOutcomeId": "relevant-tailored-training",
+          "outcome": "Relevant Tailored Training",
+          "pillar": "Training & Development",
+          "frameworkRef": "AT-3",
+          "assuranceLevel": "Required",
+          "evidenceTypes": [
+            "Curriculum Document",
+            "Training Record"
+          ],
+          "cadence": "Annual",
+          "notes": "Role-based security and privacy training.",
+          "weight": 5,
+          "notAssessed": false
+        },
+        {
+          "seatOutcomeId": "targeted-communication",
+          "outcome": "Targeted Communication",
+          "pillar": "Engagement & Culture",
+          "frameworkRef": "AT-2",
+          "assuranceLevel": "Expected",
+          "evidenceTypes": [
+            "Communication Artifact"
+          ],
+          "cadence": "Continuous",
+          "notes": "Awareness techniques used to raise security and privacy awareness.",
+          "weight": 3,
+          "notAssessed": false
+        },
+        {
+          "seatOutcomeId": "continuous-improvement",
+          "outcome": "Continuous Improvement",
+          "pillar": "Strategy & Governance",
+          "frameworkRef": "AT-2, AT-3",
+          "assuranceLevel": "Expected",
+          "evidenceTypes": [
+            "Assessment Report",
+            "Other"
+          ],
+          "cadence": "Annual",
+          "notes": "Content is updated and takes in lessons learned from incidents.",
+          "weight": 4,
+          "notAssessed": false
+        },
+        {
+          "seatOutcomeId": "active-participation",
+          "outcome": "Active Participation",
+          "pillar": "Engagement & Culture",
+          "frameworkRef": "AT-2(2), AT-2(3)",
+          "assuranceLevel": "Expected",
+          "evidenceTypes": [
+            "Incident Report",
+            "Training Record"
+          ],
+          "cadence": "Continuous",
+          "notes": "Users recognize and report insider threat indicators and social engineering.",
+          "weight": 4,
+          "notAssessed": false
+        },
+        {
+          "seatOutcomeId": "performance-measurement",
+          "outcome": "Performance Measurement",
+          "pillar": "Assessment & Metrics",
+          "frameworkRef": "AT-4, AT-6",
+          "assuranceLevel": "Expected",
+          "evidenceTypes": [
+            "Training Record",
+            "Metric Report"
+          ],
+          "cadence": "Continuous",
+          "notes": "Training is documented and monitored, and results are fed back to defined personnel.",
+          "weight": 3,
+          "notAssessed": false
+        },
+        {
+          "seatOutcomeId": "effective-learning-methods",
+          "outcome": "Effective Learning Methods",
+          "pillar": "Training & Development",
+          "frameworkRef": "AT-2(1)",
+          "assuranceLevel": "Recommended",
+          "evidenceTypes": [
+            "Simulation Results",
+            "Curriculum Document"
+          ],
+          "cadence": "Annual",
+          "notes": "Practical exercises that simulate real events.",
+          "weight": 2,
+          "notAssessed": false
+        },
+        {
+          "seatOutcomeId": "behavioral-impact",
+          "outcome": "Behavioral Impact",
+          "pillar": "Assessment & Metrics",
+          "frameworkRef": "AT-2(1), AT-2(3)",
+          "assuranceLevel": "Expected",
+          "evidenceTypes": [
+            "Simulation Results",
+            "Incident Report"
+          ],
+          "cadence": "Quarterly",
+          "notes": "Behavior under simulation and real social engineering attempts.",
+          "weight": 3,
+          "notAssessed": true
+        }
+      ]
     }
   ]
 }

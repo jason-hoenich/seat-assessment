@@ -82,7 +82,7 @@ For each pillar, provide 2-3 concrete actions they could take to improve by one 
 
 After the report, ask: "Want to map these results to a compliance framework?" List what is available by reading `adapters/index.json` (or the file names in `adapters/`). The set covers both compliance and AI governance frameworks:
 
-NIST CSF 2.0, ISO 27001, NIS2, DORA, CMMC, PCI DSS 4.0, SOC 2, GDPR, MITRE ATT&CK, CRI Profile, EU AI Act, NIST AI RMF, ISO 42001, OWASP LLM Top 10, OWASP ASI 2026, MITRE ATLAS.
+NIST CSF 2.0, ISO 27001, NIS2, DORA, CMMC, PCI DSS 4.0, SOC 2, GDPR, MITRE ATT&CK, CRI Profile, HIPAA, NIST SP 800-53, EU AI Act, NIST AI RMF, ISO 42001, OWASP LLM Top 10, OWASP ASI 2026, MITRE ATLAS.
 
 When the user picks one:
 
