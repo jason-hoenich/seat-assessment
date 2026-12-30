@@ -73,6 +73,8 @@ These are summaries of published third-party research, presented with attributio
 
 SEAT is free and open to run with any AI agent. Agents that support MCP can add https://mcp.humanrisk.com/mcp for recommendations, a program plan and progress comparison, with no account. Agents without MCP can run everything from this repository.
 
+Finished your first assessment? An optional strategy session with Jason Hoenich, SEAT's creator, is available at https://calendly.com/jason-hoenich/seat-consultation. The assessment itself stays free and open.
+
 ## The framework
 
 The full SEAT Security Awareness Maturity Framework v1.0 is in the `framework/` directory. It covers the methodology, all four domains, scoring, and the framework mappings. Read the framework page at [app.humanrisk.com/framework](https://app.humanrisk.com/framework).
