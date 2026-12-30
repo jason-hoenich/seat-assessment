@@ -76,4 +76,4 @@ After scoring, identify:
 2. **Any pillar more than 1 level below the others** -- this gap creates systemic risk regardless of strength elsewhere.
 3. **The spread between your highest and lowest pillar** -- a spread greater than 1.5 points suggests the program is lopsided and would benefit from rebalancing.
 
-The hosted assessment at [app.humanrisk.com](https://app.humanrisk.com) provides AI-powered gap analysis, compliance framework mapping, and program plan generation from your scores.
+SEAT is free and open to run with any AI agent. Agents that support MCP can add https://mcp.humanrisk.com/mcp for recommendations, a program plan and progress comparison, with no account.

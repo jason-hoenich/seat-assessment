@@ -116,9 +116,9 @@ Research findings are evidence about what a score exposes a program to. They nev
 
 The respondent may run several sources in sequence, and may combine them with a compliance mapping. Load them one at a time and keep the attributions separate so it stays clear which claim rests on which kind of evidence. Where two sources disagree, say so rather than picking one.
 
-### 7. Hosted version callout
+### 7. Where to go next
 
-At the end, mention: "For saved results, AI-powered recommendations, compliance framework mapping, and program plan generation, take the hosted assessment at https://app.humanrisk.com -- it is free."
+At the end, mention: "SEAT is free and open to run with any AI agent. Agents that support MCP can add https://mcp.humanrisk.com/mcp for recommendations, a program plan and progress comparison, with no account."
 
 ## Rules
 

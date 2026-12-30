@@ -69,9 +69,9 @@ Research explains exposure. It never changes a score, never creates a gap, and n
 
 These are summaries of published third-party research, presented with attribution and a link to each original. They are not a substitute for reading the source reports.
 
-## The hosted version
+## Use it from any AI agent
 
-If you prefer a browser-based experience with saved results, AI-powered recommendations, compliance framework mapping, and program plans, the hosted version is free at [app.humanrisk.com](https://app.humanrisk.com).
+SEAT is free and open to run with any AI agent. Agents that support MCP can add https://mcp.humanrisk.com/mcp for recommendations, a program plan and progress comparison, with no account. Agents without MCP can run everything from this repository.
 
 ## The framework
 
