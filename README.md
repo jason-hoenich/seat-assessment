@@ -39,7 +39,7 @@ Working from URLs instead of a clone? Point your assistant at `AGENTS.md`, `asse
 | `assessment/questions.json` | The same instrument in machine-readable JSON |
 | `assessment/scoring.md` | Scoring rules and maturity bands |
 | `assessment/facilitation.md` | Per-question context: why each question exists, what strong looks like, and the trap that inflates scores |
-| `adapters/` | 16 compliance and AI governance framework mappings, applied locally by your assistant |
+| `adapters/` | 18 compliance and AI governance framework mappings, applied locally by your assistant |
 | `adapters/outcomes.md` | The SEAT outcome definitions and the question-to-outcome map |
 | `adapters/index.json` | All mappings in machine-readable form |
 | `research/` | Published research sources, mapped to SEAT outcomes and applied locally |
