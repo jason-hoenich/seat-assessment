@@ -38,8 +38,8 @@ The questions and their options are in `assessment/questions.md` (or `assessment
 
 After all 21 questions are answered:
 
-1. **Per-pillar score:** Average the maturity values (1-5) of all questions in each pillar.
-2. **Overall score:** Average the four pillar scores.
+1. **Per-pillar score:** Average the maturity values (1-5) of all questions in each pillar, rounded to one decimal.
+2. **Overall score:** Weighted average of the four rounded pillar scores: Strategy 30%, Engagement 25%, Assessment 25%, Training 20%. Round to one decimal.
 3. **Maturity level:** Map each score to a level using this scale:
 
 | Score | Level |

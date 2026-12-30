@@ -17,7 +17,7 @@ Average the maturity values of all questions in that pillar.
 
 ### Overall maturity score
 
-Average all four pillar scores. (This weights each pillar equally in the LLM-administered version. The hosted version at app.humanrisk.com applies weighted scoring: Strategy 30%, Engagement 25%, Assessment 25%, Training 20%.)
+Round each pillar score to one decimal, then take the weighted average: Strategy 30%, Engagement 25%, Assessment 25%, Training 20%. Round the result to one decimal. This is the same calculation app.humanrisk.com uses.
 
 ### Maturity levels
 
