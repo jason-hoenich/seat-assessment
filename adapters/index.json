@@ -1920,6 +1920,7 @@
       "version": "2024/1689 (Digital Omnibus, June 2026)",
       "lastUpdated": "2026-07-08",
       "officialLink": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689",
+      "basis": "Inferred, not measured. None of the 21 core SEAT questions asks about AI or AI agents. These results infer alignment from general security awareness practice and do not measure AI or agent readiness.",
       "file": "adapters/eu-ai-act.md",
       "mappings": [
         {
@@ -2604,6 +2605,7 @@
       "version": "2023",
       "lastUpdated": "2026-07-22",
       "officialLink": "https://www.iso.org/standard/42001",
+      "basis": "Inferred, not measured. None of the 21 core SEAT questions asks about AI or AI agents. These results infer alignment from general security awareness practice and do not measure AI or agent readiness.",
       "file": "adapters/iso-42001.md",
       "mappings": [
         {
@@ -2826,6 +2828,7 @@
       "version": "living",
       "lastUpdated": "2026-07-22",
       "officialLink": "https://atlas.mitre.org/",
+      "basis": "Inferred, not measured. None of the 21 core SEAT questions asks about AI or AI agents. These results infer alignment from general security awareness practice and do not measure AI or agent readiness.",
       "file": "adapters/mitre-atlas.md",
       "mappings": [
         {
@@ -3531,6 +3534,7 @@
       "version": "1.0",
       "lastUpdated": "2026-07-08",
       "officialLink": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "basis": "Inferred, not measured. None of the 21 core SEAT questions asks about AI or AI agents. These results infer alignment from general security awareness practice and do not measure AI or agent readiness.",
       "file": "adapters/nist-ai-rmf.md",
       "mappings": [
         {
@@ -4050,6 +4054,7 @@
       "version": "2026",
       "lastUpdated": "2026-06-16",
       "officialLink": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+      "basis": "Inferred, not measured. None of the 21 core SEAT questions asks about AI or AI agents. These results infer alignment from general security awareness practice and do not measure AI or agent readiness.",
       "file": "adapters/owasp-asi-2026.md",
       "mappings": [
         {
@@ -4316,6 +4321,7 @@
       "version": "2025",
       "lastUpdated": "2026-07-22",
       "officialLink": "https://genai.owasp.org/llm-top-10/",
+      "basis": "Inferred, not measured. None of the 21 core SEAT questions asks about AI or AI agents. These results infer alignment from general security awareness practice and do not measure AI or agent readiness.",
       "file": "adapters/owasp-llm.md",
       "mappings": [
         {

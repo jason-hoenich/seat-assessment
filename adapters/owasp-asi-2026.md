@@ -7,6 +7,10 @@ Mapping of SEAT outcomes to the OWASP Top 10 for Agentic Applications (ASI) 2026
 **Official reference:** https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/  
 **Adapter id:** `owasp-asi-2026`
 
+## Basis of these results
+
+**Inferred, not measured. None of the 21 core SEAT questions asks about AI or AI agents. These results infer alignment from general security awareness practice and do not measure AI or agent readiness.** State this before showing any score.
+
 ## How an assistant applies this adapter
 
 You need the respondent's per-question scores (1-5) from `assessment/questions.md`, produced by the flow in `AGENTS.md`. Then:
@@ -17,7 +21,7 @@ You need the respondent's per-question scores (1-5) from `assessment/questions.m
    - Expected: outcome score >= 2.5
    - Recommended: outcome score >= 1.5
    At or above the row's threshold is **met**. Below it is a **gap**. There is no partial state; the platform scores this as met or not met, and this export matches it.
-3. **Rows marked "Not assessed".** Some requirements map to a SEAT outcome that no core question feeds. Report these as **not assessed**, never as a gap, and leave them out of the overall score entirely. A gap means the program was measured and fell short. Not assessed means the 21-question core instrument does not cover it. Say so plainly, list the evidence the framework expects so the respondent knows what it would take, and note that the hosted assessment at https://app.humanrisk.com asks the additional framework-specific questions that score these outcomes.
+3. **Rows marked "Not assessed".** Some requirements map to a SEAT outcome that no core question feeds. Report these as **not assessed**, never as a gap, and leave them out of the overall score entirely. A gap means the program was measured and fell short. Not assessed means the 21-question core instrument does not cover it. Say so plainly, and list the evidence the framework expects so the respondent knows what it would take. Evidence for these outcomes comes from the respondent's own behavior data, such as report rates, repeat-clicker trends and incident trends.
 4. **List missing evidence.** For any row that is a gap at Required or Expected assurance, report that row's evidence types as missing evidence together with its framework reference.
 5. **Compute the overall alignment score.** Using only the scored rows: the effective score is the outcome score when met, and `(outcome score / 5) * threshold * 0.5` when it is a gap, which is the penalty the platform applies. Multiply each effective score by the row weight, sum, and divide by the total weight of the scored rows. Round to one decimal. The result is on a 0 to 5 scale, not a percentage.
 

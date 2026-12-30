@@ -63,7 +63,7 @@ To score an outcome, average the scores of every question mapped to it, skipping
 
 ## Outcomes the core instrument does not score
 
-Two outcomes, `behavioral-impact` and `behavioral-impact-assessment`, are referenced by adapters but are not scored by any of the 21 core questions. In the hosted assessment they are scored by additional framework-specific questions that are outside this core instrument. Here, any requirement mapped to them is reported as **not assessed** rather than as a gap, and is excluded from the overall alignment score. Reporting them as gaps would mark every program as failing a requirement it was never asked about, and would drag every score down by a fixed amount. If you need those outcomes scored, the hosted assessment at https://app.humanrisk.com asks the additional questions.
+Two outcomes, `behavioral-impact` and `behavioral-impact-assessment`, are referenced by adapters but are not scored by any of the 21 core questions. Here, any requirement mapped to them is reported as **not assessed** rather than as a gap, and is excluded from the overall alignment score. Reporting them as gaps would mark every program as failing a requirement it was never asked about, and would drag every score down by a fixed amount. Evidence for these outcomes comes from the respondent's own behavior data, such as report rates, repeat-clicker trends and incident trends.
 
 The two ids also overlap in meaning. Both are load-bearing across the adapters, so both are retained here exactly as published and are not merged in this export.
 
