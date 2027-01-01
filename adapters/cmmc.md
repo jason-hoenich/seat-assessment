@@ -3,7 +3,7 @@
 Mapping of SEAT outcomes to CMMC 2.0 practices for defense contractors handling CUI.
 
 **Version:** 2.0  
-**Adapter last updated:** 2025-01-27  
+**Adapter last updated:** 2027-01-01  
 **Official reference:** https://www.acq.osd.mil/cmmc/  
 **Adapter id:** `cmmc`
 
@@ -27,56 +27,56 @@ Report the overall score, met/gap per requirement, any not-assessed requirements
 
 | SEAT outcome | Outcome id | Framework reference | Assurance | Evidence expected | Cadence | Weight | Scored |
 |---|---|---|---|---|---|---|---|
-| Strategic Alignment | `strategic-alignment` | RM.L2-3.11.1, GOV.L2-P1.1 | Required | Assessment Report, Policy Document, Other | Annual | 5 | Yes |
-| Governance Documentation | `governance-documentation` | GOV.L2-P1.1, GOV.L2-P1.2 | Required | Policy Document, Other | Annual | 4 | Yes |
-| Executive Support | `executive-support` | GOV.L2-P1.1, GOV.L2-P1.3 | Required | Other, Policy Document | Annual | 5 | Yes |
-| Continuous Improvement | `continuous-improvement` | GOV.L2-P1.4, AT.L2-3.1.5 | Required | Assessment Report, Metric Report, Other | Continuous | 4 | Yes |
-| Targeted Communication | `targeted-communication` | AT.L2-3.1.2 | Required | Training Record, Curriculum Document, Communication Artifact | Annual | 4 | Yes |
-| Cultural Relevance | `cultural-relevance` | AT.L2-3.1.2 | Recommended | Feedback Survey, Communication Artifact | Continuous | 2 | Yes |
-| Active Participation | `active-participation` | IR.L2-3.6.1, AT.L2-3.1.2 | Required | Incident Report, Training Record | Continuous | 4 | Yes |
-| Feedback Responsiveness | `feedback-responsiveness` | AT.L2-3.1.5, GOV.L2-P1.4 | Expected | Feedback Survey, Training Record | As Needed | 3 | Yes |
-| Performance Measurement | `performance-measurement` | AT.L2-3.1.4, GOV.L2-P1.4 | Required | Metric Report, Assessment Report, Training Record | Annual | 4 | Yes |
-| Risk Driven Assessment | `risk-driven-assessment` | RM.L2-3.11.1, AT.L2-3.1.2 | Required | Assessment Report, Curriculum Document, Policy Document | Annual | 5 | Yes |
-| Behavioral Impact | `behavioral-impact` | AT.L2-3.1.4, IR.L2-3.6.1 | Expected | Simulation Results, Incident Report | Quarterly | 3 | **Not assessed** |
-| Relevant Tailored Training | `relevant-tailored-training` | AT.L2-3.1.2, AT.L3-3.1.3 | Required | Curriculum Document, Training Record | Annual | 5 | Yes |
-| Effective Learning Methods | `effective-learning-methods` | AT.L2-3.1.2 | Expected | Training Record, Feedback Survey | As Needed | 3 | Yes |
-| Accessible Inclusive Training | `accessible-inclusive-training` | AT.L2-3.1.1 | Required | Training Record, Communication Artifact | Continuous | 3 | Yes |
-| Flexible Effective Delivery | `flexible-effective-delivery` | AT.L2-3.1.4 | Required | Training Record | Annual | 4 | Yes |
-| Integrated Training Lifecycle | `integrated-training-lifecycle` | AT.L2-3.1.1, AT.L2-3.1.4 | Required | Training Record | Onboarding | 4 | Yes |
+| Strategic Alignment | `strategic-alignment` | RA.L2-3.11.1, CA.L2-3.12.4 | Required | Assessment Report, Policy Document, Other | Annual | 5 | Yes |
+| Governance Documentation | `governance-documentation` | CA.L2-3.12.4 | Required | Policy Document, Other | Annual | 4 | Yes |
+| Executive Support | `executive-support` | 32 CFR 170.22 | Required | Other, Policy Document | Annual | 5 | Yes |
+| Continuous Improvement | `continuous-improvement` | CA.L2-3.12.1, CA.L2-3.12.3 | Required | Assessment Report, Metric Report, Other | Continuous | 4 | Yes |
+| Targeted Communication | `targeted-communication` | AT.L2-3.2.1 | Required | Training Record, Curriculum Document, Communication Artifact | Annual | 4 | Yes |
+| Cultural Relevance | `cultural-relevance` | AT.L2-3.2.1 | Recommended | Feedback Survey, Communication Artifact | Continuous | 2 | Yes |
+| Active Participation | `active-participation` | IR.L2-3.6.1, AT.L2-3.2.3 | Required | Incident Report, Training Record | Continuous | 4 | Yes |
+| Feedback Responsiveness | `feedback-responsiveness` | CA.L2-3.12.2 | Expected | Feedback Survey, Training Record | As Needed | 3 | Yes |
+| Performance Measurement | `performance-measurement` | CA.L2-3.12.1, CA.L2-3.12.3 | Required | Metric Report, Assessment Report, Training Record | Annual | 4 | Yes |
+| Risk Driven Assessment | `risk-driven-assessment` | RA.L2-3.11.1, AT.L2-3.2.1 | Required | Assessment Report, Curriculum Document, Policy Document | Annual | 5 | Yes |
+| Behavioral Impact | `behavioral-impact` | AT.L2-3.2.1, IR.L2-3.6.1 | Expected | Simulation Results, Incident Report | Quarterly | 3 | **Not assessed** |
+| Relevant Tailored Training | `relevant-tailored-training` | AT.L2-3.2.2, AT.L3-3.2.2e | Required | Curriculum Document, Training Record | Annual | 5 | Yes |
+| Effective Learning Methods | `effective-learning-methods` | AT.L2-3.2.1 | Expected | Training Record, Feedback Survey | As Needed | 3 | Yes |
+| Accessible Inclusive Training | `accessible-inclusive-training` | AT.L2-3.2.1 | Required | Training Record, Communication Artifact | Continuous | 3 | Yes |
+| Flexible Effective Delivery | `flexible-effective-delivery` | AT.L2-3.2.1, AT.L3-3.2.1e | Required | Training Record | Annual | 4 | Yes |
+| Integrated Training Lifecycle | `integrated-training-lifecycle` | AT.L2-3.2.1, AT.L2-3.2.2 | Required | Training Record | Onboarding | 4 | Yes |
 
 ## Mapping notes
 
-**Strategic Alignment (RM.L2-3.11.1, GOV.L2-P1.1).** CMMC requires periodic risk assessment and a documented cybersecurity program plan that aligns with organizational objectives.
+**Strategic Alignment (RA.L2-3.11.1, CA.L2-3.12.4).** CMMC requires periodic risk assessment and a system security plan. Aligning the awareness program to both ties it to organizational objectives.
 
-**Governance Documentation (GOV.L2-P1.1, GOV.L2-P1.2).** CMMC mandates documented cybersecurity program plans, policies, and procedures for all practices.
+**Governance Documentation (CA.L2-3.12.4).** CMMC requires a documented, periodically updated system security plan that describes how each security requirement is implemented, including awareness and training.
 
-**Executive Support (GOV.L2-P1.1, GOV.L2-P1.3).** Leadership commitment and adequate resource allocation are critical for CMMC compliance and program effectiveness.
+**Executive Support (32 CFR 170.22).** A named Affirming Official must attest to continuing compliance, annually after assessment. CMMC has no separate practice for executive support, so this affirmation is the closest requirement.
 
-**Continuous Improvement (GOV.L2-P1.4, AT.L2-3.1.5).** CMMC requires ongoing monitoring of cybersecurity program effectiveness and updating training as needed.
+**Continuous Improvement (CA.L2-3.12.1, CA.L2-3.12.3).** CMMC requires security controls, including awareness and training, to be assessed periodically and monitored on an ongoing basis.
 
-**Targeted Communication (AT.L2-3.1.2).** CMMC requires security awareness training that addresses risks associated with specific activities and organizational policies.
+**Targeted Communication (AT.L2-3.2.1).** CMMC requires security awareness training that addresses risks associated with specific activities and organizational policies.
 
-**Cultural Relevance (AT.L2-3.1.2).** Effective awareness programs consider organizational context and culture to improve engagement and understanding.
+**Cultural Relevance (AT.L2-3.2.1).** Effective awareness programs consider organizational context and culture to improve engagement and understanding.
 
-**Active Participation (IR.L2-3.6.1, AT.L2-3.1.2).** CMMC requires operational incident handling capability and training on reporting procedures.
+**Active Participation (IR.L2-3.6.1, AT.L2-3.2.3).** CMMC requires an incident handling capability and training on recognizing and reporting potential insider threat indicators.
 
-**Feedback Responsiveness (AT.L2-3.1.5, GOV.L2-P1.4).** CMMC requires updating training based on evolving needs and program effectiveness reviews.
+**Feedback Responsiveness (CA.L2-3.12.2).** CMMC requires plans of action to correct deficiencies. Feedback on the awareness program should feed those plans.
 
-**Performance Measurement (AT.L2-3.1.4, GOV.L2-P1.4).** CMMC mandates annual security awareness training and monitoring of cybersecurity program effectiveness.
+**Performance Measurement (CA.L2-3.12.1, CA.L2-3.12.3).** CMMC requires controls to be assessed and monitored for continued effectiveness, which includes awareness and training.
 
-**Risk Driven Assessment (RM.L2-3.11.1, AT.L2-3.1.2).** CMMC requires periodic risk assessment and training that addresses identified organizational risks.
+**Risk Driven Assessment (RA.L2-3.11.1, AT.L2-3.2.1).** CMMC requires periodic risk assessment and training that addresses identified organizational risks.
 
-**Behavioral Impact (AT.L2-3.1.4, IR.L2-3.6.1).** Assessing behavioral changes through simulations and incident data supports CMMC compliance verification.
+**Behavioral Impact (AT.L2-3.2.1, IR.L2-3.6.1).** Assessing behavioral changes through simulations and incident data supports CMMC compliance verification.
 
-**Relevant Tailored Training (AT.L2-3.1.2, AT.L3-3.1.3).** CMMC requires training tailored to roles and specific organizational risks, with specialized training for privileged functions.
+**Relevant Tailored Training (AT.L2-3.2.2, AT.L3-3.2.2e).** CMMC requires people to be trained for their assigned security duties. Level 3 adds practical exercises tailored by role.
 
-**Effective Learning Methods (AT.L2-3.1.2).** CMMC implies that training methods should effectively inform personnel about risks and procedures.
+**Effective Learning Methods (AT.L2-3.2.1).** CMMC implies that training methods should effectively inform personnel about risks and procedures.
 
-**Accessible Inclusive Training (AT.L2-3.1.1).** CMMC requires security awareness training for all information system users, including personnel and contractors.
+**Accessible Inclusive Training (AT.L2-3.2.1).** CMMC requires managers, system administrators and users to be made aware of the risks tied to their work, so training has to reach all of them.
 
-**Flexible Effective Delivery (AT.L2-3.1.4).** CMMC specifies minimum annual training frequency, but effective delivery methods are implied for compliance.
+**Flexible Effective Delivery (AT.L2-3.2.1, AT.L3-3.2.1e).** Level 2 sets no training frequency. Level 3 requires awareness training at hire, after a significant cyber event and at least annually. Delivery method is open at both levels.
 
-**Integrated Training Lifecycle (AT.L2-3.1.1, AT.L2-3.1.4).** CMMC requires initial and recurring security awareness training for all information system users.
+**Integrated Training Lifecycle (AT.L2-3.2.1, AT.L2-3.2.2).** CMMC requires awareness for all users and training for assigned duties. Building both into onboarding and role changes is the practical way to show it.
 
 ---
 

@@ -3,7 +3,7 @@
 Mapping of SEAT outcomes to NIST CSF 2.0 controls and practices.
 
 **Version:** 2.0  
-**Adapter last updated:** 2025-01-27  
+**Adapter last updated:** 2027-01-01  
 **Official reference:** https://www.nist.gov/cyberframework  
 **Adapter id:** `nist-csf-2.0`
 
@@ -34,10 +34,10 @@ Report the overall score, met/gap per requirement, any not-assessed requirements
 | Targeted Communication | `targeted-communication` | PR.AT-02 | Expected | Communication Artifact, Training Record, Curriculum Document | As Needed | 3 | Yes |
 | Cultural Relevance | `cultural-relevance` | PR.AT-01 | Recommended | Communication Artifact, Feedback Survey | Continuous | 2 | Yes |
 | Active Participation | `active-participation` | PR.AT-01 | Expected | Feedback Survey, Incident Report | Continuous | 3 | Yes |
-| Feedback Responsiveness | `feedback-responsiveness` | ID.IM-01, RS.CO-01 | Expected | Feedback Survey | Quarterly | 3 | Yes |
+| Feedback Responsiveness | `feedback-responsiveness` | ID.IM-01, ID.IM-03 | Expected | Feedback Survey | Quarterly | 3 | Yes |
 | Performance Measurement | `performance-measurement` | GV.OV-01, ID.RA-01 | Expected | Metric Report, Assessment Report | Quarterly | 4 | Yes |
 | Risk Driven Assessment | `risk-driven-assessment` | ID.RA-01, GV.RM-03 | Expected | Assessment Report, Policy Document, Curriculum Document | Semi-Annual | 5 | Yes |
-| Behavioral Impact Assessment | `behavioral-impact-assessment` | PR.AT-01, DE.CM-01 | Recommended | Simulation Results, Incident Report | Quarterly | 3 | **Not assessed** |
+| Behavioral Impact Assessment | `behavioral-impact-assessment` | PR.AT-01, DE.CM-03 | Recommended | Simulation Results, Incident Report | Quarterly | 3 | **Not assessed** |
 | Relevant Tailored Training | `relevant-tailored-training` | PR.AT-02 | Expected | Curriculum Document, Training Record, Assessment Report | Annual | 4 | Yes |
 | Effective Learning Methods | `effective-learning-methods` | PR.AT-01 | Recommended | Training Record, Simulation Results, Feedback Survey | As Needed | 3 | Yes |
 | Accessible Inclusive Training | `accessible-inclusive-training` | PR.AT-01 | Expected | Communication Artifact | Continuous | 3 | Yes |
@@ -60,13 +60,13 @@ Report the overall score, met/gap per requirement, any not-assessed requirements
 
 **Active Participation (PR.AT-01).** Fostering a security-aware culture that encourages active employee participation in security initiatives.
 
-**Feedback Responsiveness (ID.IM-01, RS.CO-01).** Continuous evaluation is applied to identify improvements based on stakeholder feedback.
+**Feedback Responsiveness (ID.IM-01, ID.IM-03).** Continuous evaluation is applied to identify improvements based on stakeholder feedback.
 
 **Performance Measurement (GV.OV-01, ID.RA-01).** Results of cybersecurity risk management activities and performance are tracked and used to inform strategy.
 
 **Risk Driven Assessment (ID.RA-01, GV.RM-03).** Cybersecurity risks are identified and understood, informing awareness program priorities.
 
-**Behavioral Impact Assessment (PR.AT-01, DE.CM-01).** Monitoring and assessing changes in employee security behaviors and incident response.
+**Behavioral Impact Assessment (PR.AT-01, DE.CM-03).** Monitoring and assessing changes in employee security behaviors and incident response.
 
 **Relevant Tailored Training (PR.AT-02).** Training content is specific to roles and identified organizational risks.
 

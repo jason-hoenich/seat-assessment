@@ -3,7 +3,7 @@
 Mapping of SEAT outcomes to PCI DSS 4.0 requirements.
 
 **Version:** 4.0  
-**Adapter last updated:** 2025-01-27  
+**Adapter last updated:** 2027-01-01  
 **Official reference:** https://www.pcisecuritystandards.org/document_library/  
 **Adapter id:** `pci-dss-4.0`
 
@@ -33,11 +33,11 @@ Report the overall score, met/gap per requirement, any not-assessed requirements
 | Continuous Improvement | `continuous-improvement` | 12.6.2, 12.3, 12.10.6 | Required | Assessment Report, Other | Annual | 5 | Yes |
 | Targeted Communication | `targeted-communication` | 12.6.1, 12.6.3 | Required | Training Record, Communication Artifact, Curriculum Document | Annual | 4 | Yes |
 | Cultural Relevance | `cultural-relevance` | 12.6 | Recommended | Feedback Survey, Communication Artifact | Continuous | 2 | Yes |
-| Active Participation | `active-participation` | 12.6.3.3 | Required | Incident Report, Feedback Survey | Continuous | 4 | Yes |
-| Feedback Responsiveness | `feedback-responsiveness` | 12.6.4 | Expected | Training Record, Feedback Survey | Annual | 3 | Yes |
+| Active Participation | `active-participation` | 12.6.3.1 | Required | Incident Report, Feedback Survey | Continuous | 4 | Yes |
+| Feedback Responsiveness | `feedback-responsiveness` | 12.6.3 | Expected | Training Record, Feedback Survey | Annual | 3 | Yes |
 | Performance Measurement | `performance-measurement` | 12.6.2, 12.3.1 | Required | Metric Report, Assessment Report | Annual | 4 | Yes |
 | Risk Driven Assessment | `risk-driven-assessment` | 12.3, 12.3.1 | Required | Risk Assessment, Assessment Report, Policy Document | Semi-Annual | 5 | Yes |
-| Behavioral Impact Assessment | `behavioral-impact-assessment` | 12.6.3.1, 12.6.3.3 | Required | Simulation Results, Incident Report | Quarterly | 4 | **Not assessed** |
+| Behavioral Impact Assessment | `behavioral-impact-assessment` | 12.6.3.1 | Required | Simulation Results, Incident Report | Quarterly | 4 | **Not assessed** |
 | Relevant Tailored Training | `relevant-tailored-training` | 12.6.3, 6.2.2 | Required | Curriculum Document, Training Record | Annual | 5 | Yes |
 | Effective Learning Methods | `effective-learning-methods` | 12.6 | Expected | Simulation Results, Feedback Survey | As Needed | 3 | Yes |
 | Accessible Inclusive Training | `accessible-inclusive-training` | 12.6.1 | Required | Communication Artifact | Continuous | 3 | Yes |
@@ -58,15 +58,15 @@ Report the overall score, met/gap per requirement, any not-assessed requirements
 
 **Cultural Relevance (12.6).** While not explicitly called out, effective awareness programs consider cultural context for better engagement.
 
-**Active Participation (12.6.3.3).** Encouraging and enabling personnel to report suspicious activities is a direct PCI DSS requirement.
+**Active Participation (12.6.3.1).** Awareness training must cover phishing and social engineering. Staff who recognize and report them put that training into practice.
 
-**Feedback Responsiveness (12.6.4).** Feedback mechanisms, especially acknowledgements, are required and should drive program improvements.
+**Feedback Responsiveness (12.6.3).** Personnel must acknowledge at least once every 12 months that they have read and understood the security policy. Questions and feedback gathered then should drive program improvements.
 
 **Performance Measurement (12.6.2, 12.3.1).** Metrics are essential for demonstrating the effectiveness of the awareness program and informing TRAs.
 
 **Risk Driven Assessment (12.3, 12.3.1).** PCI DSS 4.0 mandates targeted risk analyses to ensure security controls, including awareness, address specific risks.
 
-**Behavioral Impact Assessment (12.6.3.1, 12.6.3.3).** Assessing behavioral changes related to phishing and incident reporting is directly supported by PCI DSS.
+**Behavioral Impact Assessment (12.6.3.1).** Assessing behavioral changes related to phishing and incident reporting is directly supported by PCI DSS.
 
 **Relevant Tailored Training (12.6.3, 6.2.2).** Training must be tailored to job roles and cover specific threats relevant to the CDE.
 

@@ -18,10 +18,10 @@
   "adapters": [
     {
       "id": "cri",
-      "name": "Cyber Resilience Initiative (CRI)",
+      "name": "CRI Profile (Cyber Risk Institute)",
       "description": "Comprehensive mapping of SEAT outcomes to CRI Profile v2.1 requirements for financial institutions focusing on operational resilience and cyber risk management.",
       "version": "2.1",
-      "lastUpdated": "2025-01-27",
+      "lastUpdated": "2027-01-01",
       "officialLink": "https://www.cisa.gov/cross-sector-cybersecurity-performance-goals",
       "file": "adapters/cri.md",
       "mappings": [
@@ -1411,7 +1411,7 @@
       "name": "Cybersecurity Maturity Model Certification (CMMC)",
       "description": "Mapping of SEAT outcomes to CMMC 2.0 practices for defense contractors handling CUI.",
       "version": "2.0",
-      "lastUpdated": "2025-01-27",
+      "lastUpdated": "2027-01-01",
       "officialLink": "https://www.acq.osd.mil/cmmc/",
       "file": "adapters/cmmc.md",
       "mappings": [
@@ -1419,7 +1419,7 @@
           "seatOutcomeId": "strategic-alignment",
           "outcome": "Strategic Alignment",
           "pillar": "Strategy & Governance",
-          "frameworkRef": "RM.L2-3.11.1, GOV.L2-P1.1",
+          "frameworkRef": "RA.L2-3.11.1, CA.L2-3.12.4",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Assessment Report",
@@ -1427,7 +1427,7 @@
             "Other"
           ],
           "cadence": "Annual",
-          "notes": "CMMC requires periodic risk assessment and a documented cybersecurity program plan that aligns with organizational objectives.",
+          "notes": "CMMC requires periodic risk assessment and a system security plan. Aligning the awareness program to both ties it to organizational objectives.",
           "weight": 5,
           "notAssessed": false
         },
@@ -1435,14 +1435,14 @@
           "seatOutcomeId": "governance-documentation",
           "outcome": "Governance Documentation",
           "pillar": "Strategy & Governance",
-          "frameworkRef": "GOV.L2-P1.1, GOV.L2-P1.2",
+          "frameworkRef": "CA.L2-3.12.4",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Policy Document",
             "Other"
           ],
           "cadence": "Annual",
-          "notes": "CMMC mandates documented cybersecurity program plans, policies, and procedures for all practices.",
+          "notes": "CMMC requires a documented, periodically updated system security plan that describes how each security requirement is implemented, including awareness and training.",
           "weight": 4,
           "notAssessed": false
         },
@@ -1450,14 +1450,14 @@
           "seatOutcomeId": "executive-support",
           "outcome": "Executive Support",
           "pillar": "Strategy & Governance",
-          "frameworkRef": "GOV.L2-P1.1, GOV.L2-P1.3",
+          "frameworkRef": "32 CFR 170.22",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Other",
             "Policy Document"
           ],
           "cadence": "Annual",
-          "notes": "Leadership commitment and adequate resource allocation are critical for CMMC compliance and program effectiveness.",
+          "notes": "A named Affirming Official must attest to continuing compliance, annually after assessment. CMMC has no separate practice for executive support, so this affirmation is the closest requirement.",
           "weight": 5,
           "notAssessed": false
         },
@@ -1465,7 +1465,7 @@
           "seatOutcomeId": "continuous-improvement",
           "outcome": "Continuous Improvement",
           "pillar": "Strategy & Governance",
-          "frameworkRef": "GOV.L2-P1.4, AT.L2-3.1.5",
+          "frameworkRef": "CA.L2-3.12.1, CA.L2-3.12.3",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Assessment Report",
@@ -1473,7 +1473,7 @@
             "Other"
           ],
           "cadence": "Continuous",
-          "notes": "CMMC requires ongoing monitoring of cybersecurity program effectiveness and updating training as needed.",
+          "notes": "CMMC requires security controls, including awareness and training, to be assessed periodically and monitored on an ongoing basis.",
           "weight": 4,
           "notAssessed": false
         },
@@ -1481,7 +1481,7 @@
           "seatOutcomeId": "targeted-communication",
           "outcome": "Targeted Communication",
           "pillar": "Engagement & Culture",
-          "frameworkRef": "AT.L2-3.1.2",
+          "frameworkRef": "AT.L2-3.2.1",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Training Record",
@@ -1497,7 +1497,7 @@
           "seatOutcomeId": "cultural-relevance",
           "outcome": "Cultural Relevance",
           "pillar": "Engagement & Culture",
-          "frameworkRef": "AT.L2-3.1.2",
+          "frameworkRef": "AT.L2-3.2.1",
           "assuranceLevel": "Recommended",
           "evidenceTypes": [
             "Feedback Survey",
@@ -1512,14 +1512,14 @@
           "seatOutcomeId": "active-participation",
           "outcome": "Active Participation",
           "pillar": "Engagement & Culture",
-          "frameworkRef": "IR.L2-3.6.1, AT.L2-3.1.2",
+          "frameworkRef": "IR.L2-3.6.1, AT.L2-3.2.3",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Incident Report",
             "Training Record"
           ],
           "cadence": "Continuous",
-          "notes": "CMMC requires operational incident handling capability and training on reporting procedures.",
+          "notes": "CMMC requires an incident handling capability and training on recognizing and reporting potential insider threat indicators.",
           "weight": 4,
           "notAssessed": false
         },
@@ -1527,14 +1527,14 @@
           "seatOutcomeId": "feedback-responsiveness",
           "outcome": "Feedback Responsiveness",
           "pillar": "Engagement & Culture",
-          "frameworkRef": "AT.L2-3.1.5, GOV.L2-P1.4",
+          "frameworkRef": "CA.L2-3.12.2",
           "assuranceLevel": "Expected",
           "evidenceTypes": [
             "Feedback Survey",
             "Training Record"
           ],
           "cadence": "As Needed",
-          "notes": "CMMC requires updating training based on evolving needs and program effectiveness reviews.",
+          "notes": "CMMC requires plans of action to correct deficiencies. Feedback on the awareness program should feed those plans.",
           "weight": 3,
           "notAssessed": false
         },
@@ -1542,7 +1542,7 @@
           "seatOutcomeId": "performance-measurement",
           "outcome": "Performance Measurement",
           "pillar": "Assessment & Metrics",
-          "frameworkRef": "AT.L2-3.1.4, GOV.L2-P1.4",
+          "frameworkRef": "CA.L2-3.12.1, CA.L2-3.12.3",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Metric Report",
@@ -1550,7 +1550,7 @@
             "Training Record"
           ],
           "cadence": "Annual",
-          "notes": "CMMC mandates annual security awareness training and monitoring of cybersecurity program effectiveness.",
+          "notes": "CMMC requires controls to be assessed and monitored for continued effectiveness, which includes awareness and training.",
           "weight": 4,
           "notAssessed": false
         },
@@ -1558,7 +1558,7 @@
           "seatOutcomeId": "risk-driven-assessment",
           "outcome": "Risk Driven Assessment",
           "pillar": "Assessment & Metrics",
-          "frameworkRef": "RM.L2-3.11.1, AT.L2-3.1.2",
+          "frameworkRef": "RA.L2-3.11.1, AT.L2-3.2.1",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Assessment Report",
@@ -1574,7 +1574,7 @@
           "seatOutcomeId": "behavioral-impact",
           "outcome": "Behavioral Impact",
           "pillar": "Assessment & Metrics",
-          "frameworkRef": "AT.L2-3.1.4, IR.L2-3.6.1",
+          "frameworkRef": "AT.L2-3.2.1, IR.L2-3.6.1",
           "assuranceLevel": "Expected",
           "evidenceTypes": [
             "Simulation Results",
@@ -1589,14 +1589,14 @@
           "seatOutcomeId": "relevant-tailored-training",
           "outcome": "Relevant Tailored Training",
           "pillar": "Training & Development",
-          "frameworkRef": "AT.L2-3.1.2, AT.L3-3.1.3",
+          "frameworkRef": "AT.L2-3.2.2, AT.L3-3.2.2e",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Curriculum Document",
             "Training Record"
           ],
           "cadence": "Annual",
-          "notes": "CMMC requires training tailored to roles and specific organizational risks, with specialized training for privileged functions.",
+          "notes": "CMMC requires people to be trained for their assigned security duties. Level 3 adds practical exercises tailored by role.",
           "weight": 5,
           "notAssessed": false
         },
@@ -1604,7 +1604,7 @@
           "seatOutcomeId": "effective-learning-methods",
           "outcome": "Effective Learning Methods",
           "pillar": "Training & Development",
-          "frameworkRef": "AT.L2-3.1.2",
+          "frameworkRef": "AT.L2-3.2.1",
           "assuranceLevel": "Expected",
           "evidenceTypes": [
             "Training Record",
@@ -1619,14 +1619,14 @@
           "seatOutcomeId": "accessible-inclusive-training",
           "outcome": "Accessible Inclusive Training",
           "pillar": "Training & Development",
-          "frameworkRef": "AT.L2-3.1.1",
+          "frameworkRef": "AT.L2-3.2.1",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Training Record",
             "Communication Artifact"
           ],
           "cadence": "Continuous",
-          "notes": "CMMC requires security awareness training for all information system users, including personnel and contractors.",
+          "notes": "CMMC requires managers, system administrators and users to be made aware of the risks tied to their work, so training has to reach all of them.",
           "weight": 3,
           "notAssessed": false
         },
@@ -1634,13 +1634,13 @@
           "seatOutcomeId": "flexible-effective-delivery",
           "outcome": "Flexible Effective Delivery",
           "pillar": "Training & Development",
-          "frameworkRef": "AT.L2-3.1.4",
+          "frameworkRef": "AT.L2-3.2.1, AT.L3-3.2.1e",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Training Record"
           ],
           "cadence": "Annual",
-          "notes": "CMMC specifies minimum annual training frequency, but effective delivery methods are implied for compliance.",
+          "notes": "Level 2 sets no training frequency. Level 3 requires awareness training at hire, after a significant cyber event and at least annually. Delivery method is open at both levels.",
           "weight": 4,
           "notAssessed": false
         },
@@ -1648,13 +1648,13 @@
           "seatOutcomeId": "integrated-training-lifecycle",
           "outcome": "Integrated Training Lifecycle",
           "pillar": "Training & Development",
-          "frameworkRef": "AT.L2-3.1.1, AT.L2-3.1.4",
+          "frameworkRef": "AT.L2-3.2.1, AT.L2-3.2.2",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Training Record"
           ],
           "cadence": "Onboarding",
-          "notes": "CMMC requires initial and recurring security awareness training for all information system users.",
+          "notes": "CMMC requires awareness for all users and training for assigned duties. Building both into onboarding and role changes is the practical way to show it.",
           "weight": 4,
           "notAssessed": false
         }
@@ -2351,7 +2351,7 @@
       "name": "ISO 27001",
       "description": "Mapping of SEAT outcomes to ISO/IEC 27001:2022 requirements for Information Security Management Systems (ISMS).",
       "version": "2022",
-      "lastUpdated": "2025-01-27",
+      "lastUpdated": "2027-01-01",
       "officialLink": "https://www.iso.org/standard/27001",
       "file": "adapters/iso27001.md",
       "mappings": [
@@ -2359,7 +2359,7 @@
           "seatOutcomeId": "strategic-alignment",
           "outcome": "Strategic Alignment",
           "pillar": "Strategy & Governance",
-          "frameworkRef": "Clause 6.1.2, A.5.10, A.5.22",
+          "frameworkRef": "Clause 6.1.2, Clause 6.2",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Assessment Report",
@@ -2375,7 +2375,7 @@
           "seatOutcomeId": "governance-documentation",
           "outcome": "Governance Documentation",
           "pillar": "Strategy & Governance",
-          "frameworkRef": "Clause 7.5, A.5.1, A.5.13",
+          "frameworkRef": "Clause 7.5, A.5.1, A.5.37",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Policy Document",
@@ -2405,7 +2405,7 @@
           "seatOutcomeId": "continuous-improvement",
           "outcome": "Continuous Improvement",
           "pillar": "Strategy & Governance",
-          "frameworkRef": "Clause 10.1, A.5.16, A.5.26",
+          "frameworkRef": "Clause 10.1, A.5.27",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Assessment Report",
@@ -2451,7 +2451,7 @@
           "seatOutcomeId": "active-participation",
           "outcome": "Active Participation",
           "pillar": "Engagement & Culture",
-          "frameworkRef": "Clause 7.3, A.5.15",
+          "frameworkRef": "Clause 7.3, A.6.8",
           "assuranceLevel": "Expected",
           "evidenceTypes": [
             "Incident Report",
@@ -2466,7 +2466,7 @@
           "seatOutcomeId": "feedback-responsiveness",
           "outcome": "Feedback Responsiveness",
           "pillar": "Engagement & Culture",
-          "frameworkRef": "Clause 10.1, A.5.16",
+          "frameworkRef": "Clause 10.1, A.5.27",
           "assuranceLevel": "Expected",
           "evidenceTypes": [
             "Feedback Survey",
@@ -2481,7 +2481,7 @@
           "seatOutcomeId": "performance-measurement",
           "outcome": "Performance Measurement",
           "pillar": "Assessment & Metrics",
-          "frameworkRef": "Clause 9.1, A.5.25",
+          "frameworkRef": "Clause 9.1, A.5.35",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Metric Report",
@@ -2496,7 +2496,7 @@
           "seatOutcomeId": "risk-driven-assessment",
           "outcome": "Risk Driven Assessment",
           "pillar": "Assessment & Metrics",
-          "frameworkRef": "Clause 6.1.2, A.5.22",
+          "frameworkRef": "Clause 6.1.2, A.5.7",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Assessment Report",
@@ -2603,7 +2603,7 @@
       "name": "ISO/IEC 42001:2023",
       "description": "Mapping of SEAT outcomes to ISO/IEC 42001 AI management system clauses, centered on the competence, awareness, leadership, and performance-evaluation requirements that a security awareness program provides audit evidence for.",
       "version": "2023",
-      "lastUpdated": "2026-07-22",
+      "lastUpdated": "2027-01-01",
       "officialLink": "https://www.iso.org/standard/42001",
       "basis": "Inferred, not measured. None of the 21 core SEAT questions asks about AI or AI agents. These results infer alignment from general security awareness practice and do not measure AI or agent readiness.",
       "file": "adapters/iso-42001.md",
@@ -2703,14 +2703,14 @@
           "seatOutcomeId": "active-participation",
           "outcome": "Active Participation",
           "pillar": "Engagement & Culture",
-          "frameworkRef": "Clause 10.2, Annex A.9",
+          "frameworkRef": "Clause 10.2, Annex A.3.3",
           "assuranceLevel": "Expected",
           "evidenceTypes": [
             "Incident Report",
             "Feedback Survey"
           ],
           "cadence": "Continuous",
-          "notes": "Annex A.9 (responsible use of AI systems) and clause 10.2 (nonconformity and corrective action) depend on people surfacing problems. A workforce that reports misuse or unexpected AI behavior feeds the nonconformity process the standard requires.",
+          "notes": "Annex A.3.3 (reporting of concerns) and clause 10.2 (nonconformity and corrective action) depend on people surfacing problems. A workforce that reports misuse or unexpected AI behavior feeds the nonconformity process the standard requires.",
           "weight": 4,
           "notAssessed": false
         },
@@ -2826,7 +2826,7 @@
       "name": "MITRE ATLAS",
       "description": "Mapping of SEAT outcomes to MITRE ATLAS, using its adversary tactics, techniques, and case studies as the threat model that grounds AI-focused awareness training, assessment, and red-team exercises.",
       "version": "living",
-      "lastUpdated": "2026-07-22",
+      "lastUpdated": "2027-01-01",
       "officialLink": "https://atlas.mitre.org/",
       "basis": "Inferred, not measured. None of the 21 core SEAT questions asks about AI or AI agents. These results infer alignment from general security awareness practice and do not measure AI or agent readiness.",
       "file": "adapters/mitre-atlas.md",
@@ -2850,7 +2850,7 @@
           "seatOutcomeId": "governance-documentation",
           "outcome": "Governance Documentation",
           "pillar": "Strategy & Governance",
-          "frameworkRef": "ATLAS: ML Supply Chain Compromise",
+          "frameworkRef": "ATLAS: AI Supply Chain Compromise",
           "assuranceLevel": "Recommended",
           "evidenceTypes": [
             "Policy Document",
@@ -2880,7 +2880,7 @@
           "seatOutcomeId": "targeted-communication",
           "outcome": "Targeted Communication",
           "pillar": "Engagement & Culture",
-          "frameworkRef": "ATLAS: Data Poisoning, Model Evasion",
+          "frameworkRef": "ATLAS: Poison Training Data, Evade AI Model",
           "assuranceLevel": "Expected",
           "evidenceTypes": [
             "Communication Artifact",
@@ -2926,7 +2926,7 @@
           "seatOutcomeId": "risk-driven-assessment",
           "outcome": "Risk Driven Assessment",
           "pillar": "Assessment & Metrics",
-          "frameworkRef": "ATLAS: ML Attack Staging, Model Evasion",
+          "frameworkRef": "ATLAS: AI Attack Staging, Evade AI Model",
           "assuranceLevel": "Expected",
           "evidenceTypes": [
             "Assessment Report",
@@ -3003,7 +3003,7 @@
       "name": "MITRE ATT&CK Framework",
       "description": "Mapping of SEAT outcomes to MITRE ATT&CK tactics and techniques for adversary behavior analysis and defense planning.",
       "version": "v14.1",
-      "lastUpdated": "2025-01-27",
+      "lastUpdated": "2027-01-01",
       "officialLink": "https://attack.mitre.org/",
       "file": "adapters/mitre-attack.md",
       "mappings": [
@@ -3087,7 +3087,7 @@
           "seatOutcomeId": "cultural-relevance",
           "outcome": "Cultural Relevance",
           "pillar": "Engagement & Culture",
-          "frameworkRef": "T1534 - Internal Spearphishing, T1192 - Spearphishing Link",
+          "frameworkRef": "T1534 - Internal Spearphishing, T1566.002 - Spearphishing Link",
           "assuranceLevel": "Expected",
           "evidenceTypes": [
             "Communication Artifact",
@@ -3269,7 +3269,7 @@
       "name": "NIS2 Directive",
       "description": "Mapping of SEAT outcomes to NIS2 Directive requirements for essential and important entities.",
       "version": "2022/2555",
-      "lastUpdated": "2026-05-22",
+      "lastUpdated": "2027-01-01",
       "officialLink": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2555",
       "file": "adapters/nis2.md",
       "mappings": [
@@ -3369,14 +3369,14 @@
           "seatOutcomeId": "active-participation",
           "outcome": "Active Participation",
           "pillar": "Engagement & Culture",
-          "frameworkRef": "Art. 23, Art. 24",
+          "frameworkRef": "Art. 23, Art. 30",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Incident Report",
             "Feedback Survey"
           ],
           "cadence": "Continuous",
-          "notes": "NIS2 requires robust incident reporting processes and encourages active participation in cybersecurity initiatives.",
+          "notes": "NIS2 requires significant incidents to be reported and allows voluntary notification of other incidents, threats and near misses. Both depend on employees raising problems early.",
           "weight": 4,
           "notAssessed": false
         },
@@ -3800,7 +3800,7 @@
       "name": "NIST Cybersecurity Framework 2.0",
       "description": "Mapping of SEAT outcomes to NIST CSF 2.0 controls and practices.",
       "version": "2.0",
-      "lastUpdated": "2025-01-27",
+      "lastUpdated": "2027-01-01",
       "officialLink": "https://www.nist.gov/cyberframework",
       "file": "adapters/nist-csf-2.0.md",
       "mappings": [
@@ -3915,7 +3915,7 @@
           "seatOutcomeId": "feedback-responsiveness",
           "outcome": "Feedback Responsiveness",
           "pillar": "Engagement & Culture",
-          "frameworkRef": "ID.IM-01, RS.CO-01",
+          "frameworkRef": "ID.IM-01, ID.IM-03",
           "assuranceLevel": "Expected",
           "evidenceTypes": [
             "Feedback Survey"
@@ -3960,7 +3960,7 @@
           "seatOutcomeId": "behavioral-impact-assessment",
           "outcome": "Behavioral Impact Assessment",
           "pillar": "Assessment & Metrics",
-          "frameworkRef": "PR.AT-01, DE.CM-01",
+          "frameworkRef": "PR.AT-01, DE.CM-03",
           "assuranceLevel": "Recommended",
           "evidenceTypes": [
             "Simulation Results",
@@ -4052,7 +4052,7 @@
       "name": "OWASP Top 10 for Agentic Applications 2026",
       "description": "Mapping of SEAT outcomes to the OWASP Top 10 for Agentic Applications (ASI) 2026 risk categories, extending security awareness program maturity to the oversight, identity, and governance of AI agents.",
       "version": "2026",
-      "lastUpdated": "2026-06-16",
+      "lastUpdated": "2027-01-01",
       "officialLink": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
       "basis": "Inferred, not measured. None of the 21 core SEAT questions asks about AI or AI agents. These results infer alignment from general security awareness practice and do not measure AI or agent readiness.",
       "file": "adapters/owasp-asi-2026.md",
@@ -4076,7 +4076,7 @@
           "seatOutcomeId": "governance-documentation",
           "outcome": "Governance Documentation",
           "pillar": "Strategy & Governance",
-          "frameworkRef": "ASI03:2026 - Agent Identity & Privilege Abuse, ASI04:2026 - Agentic Supply Chain Compromise",
+          "frameworkRef": "ASI03:2026 - Identity & Privilege Abuse, ASI04:2026 - Agentic Supply Chain Vulnerabilities",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Policy Document",
@@ -4091,7 +4091,7 @@
           "seatOutcomeId": "executive-support",
           "outcome": "Executive Support",
           "pillar": "Strategy & Governance",
-          "frameworkRef": "ASI08:2026 - Cascading Agent Failures, ASI10:2026 - Rogue Agents",
+          "frameworkRef": "ASI08:2026 - Cascading Failures, ASI10:2026 - Rogue Agents",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Board Minutes",
@@ -4106,7 +4106,7 @@
           "seatOutcomeId": "continuous-improvement",
           "outcome": "Continuous Improvement",
           "pillar": "Strategy & Governance",
-          "frameworkRef": "ASI06:2026 - Memory & Context Poisoning, ASI08:2026 - Cascading Agent Failures",
+          "frameworkRef": "ASI06:2026 - Memory & Context Poisoning, ASI08:2026 - Cascading Failures",
           "assuranceLevel": "Expected",
           "evidenceTypes": [
             "Assessment Report",
@@ -4167,7 +4167,7 @@
           "seatOutcomeId": "feedback-responsiveness",
           "outcome": "Feedback Responsiveness",
           "pillar": "Engagement & Culture",
-          "frameworkRef": "ASI02:2026 - Tool Misuse & Exploitation, ASI08:2026 - Cascading Agent Failures",
+          "frameworkRef": "ASI02:2026 - Tool Misuse & Exploitation, ASI08:2026 - Cascading Failures",
           "assuranceLevel": "Expected",
           "evidenceTypes": [
             "Feedback Survey",
@@ -4197,7 +4197,7 @@
           "seatOutcomeId": "risk-driven-assessment",
           "outcome": "Risk Driven Assessment",
           "pillar": "Assessment & Metrics",
-          "frameworkRef": "ASI01:2026 - Agent Goal Hijack, ASI03:2026 - Agent Identity & Privilege Abuse",
+          "frameworkRef": "ASI01:2026 - Agent Goal Hijack, ASI03:2026 - Identity & Privilege Abuse",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Assessment Report",
@@ -4288,7 +4288,7 @@
           "seatOutcomeId": "flexible-effective-delivery",
           "outcome": "Flexible Effective Delivery",
           "pillar": "Training & Development",
-          "frameworkRef": "ASI04:2026 - Agentic Supply Chain Compromise, ASI07:2026 - Insecure Inter-Agent Communication",
+          "frameworkRef": "ASI04:2026 - Agentic Supply Chain Vulnerabilities, ASI07:2026 - Insecure Inter-Agent Communication",
           "assuranceLevel": "Expected",
           "evidenceTypes": [
             "Training Record"
@@ -4302,7 +4302,7 @@
           "seatOutcomeId": "integrated-training-lifecycle",
           "outcome": "Integrated Training Lifecycle",
           "pillar": "Training & Development",
-          "frameworkRef": "ASI03:2026 - Agent Identity & Privilege Abuse, ASI10:2026 - Rogue Agents",
+          "frameworkRef": "ASI03:2026 - Identity & Privilege Abuse, ASI10:2026 - Rogue Agents",
           "assuranceLevel": "Expected",
           "evidenceTypes": [
             "Training Record"
@@ -4513,7 +4513,7 @@
       "name": "PCI DSS 4.0",
       "description": "Mapping of SEAT outcomes to PCI DSS 4.0 requirements.",
       "version": "4.0",
-      "lastUpdated": "2025-01-27",
+      "lastUpdated": "2027-01-01",
       "officialLink": "https://www.pcisecuritystandards.org/document_library/",
       "file": "adapters/pci-dss-4.0.md",
       "mappings": [
@@ -4613,14 +4613,14 @@
           "seatOutcomeId": "active-participation",
           "outcome": "Active Participation",
           "pillar": "Engagement & Culture",
-          "frameworkRef": "12.6.3.3",
+          "frameworkRef": "12.6.3.1",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Incident Report",
             "Feedback Survey"
           ],
           "cadence": "Continuous",
-          "notes": "Encouraging and enabling personnel to report suspicious activities is a direct PCI DSS requirement.",
+          "notes": "Awareness training must cover phishing and social engineering. Staff who recognize and report them put that training into practice.",
           "weight": 4,
           "notAssessed": false
         },
@@ -4628,14 +4628,14 @@
           "seatOutcomeId": "feedback-responsiveness",
           "outcome": "Feedback Responsiveness",
           "pillar": "Engagement & Culture",
-          "frameworkRef": "12.6.4",
+          "frameworkRef": "12.6.3",
           "assuranceLevel": "Expected",
           "evidenceTypes": [
             "Training Record",
             "Feedback Survey"
           ],
           "cadence": "Annual",
-          "notes": "Feedback mechanisms, especially acknowledgements, are required and should drive program improvements.",
+          "notes": "Personnel must acknowledge at least once every 12 months that they have read and understood the security policy. Questions and feedback gathered then should drive program improvements.",
           "weight": 3,
           "notAssessed": false
         },
@@ -4674,7 +4674,7 @@
           "seatOutcomeId": "behavioral-impact-assessment",
           "outcome": "Behavioral Impact Assessment",
           "pillar": "Assessment & Metrics",
-          "frameworkRef": "12.6.3.1, 12.6.3.3",
+          "frameworkRef": "12.6.3.1",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Simulation Results",

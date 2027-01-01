@@ -3,7 +3,7 @@
 Mapping of SEAT outcomes to NIS2 Directive requirements for essential and important entities.
 
 **Version:** 2022/2555  
-**Adapter last updated:** 2026-05-22  
+**Adapter last updated:** 2027-01-01  
 **Official reference:** https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2555  
 **Adapter id:** `nis2`
 
@@ -33,7 +33,7 @@ Report the overall score, met/gap per requirement, any not-assessed requirements
 | Continuous Improvement | `continuous-improvement` | Art. 21, Art. 23 | Required | Assessment Report, Incident Report | Continuous | 4 | Yes |
 | Targeted Communication | `targeted-communication` | Art. 21(2)(g) | Required | Communication Artifact, Training Record, Curriculum Document | Continuous | 4 | Yes |
 | Cultural Relevance | `cultural-relevance` | Art. 21(2)(g), Art. 20(2) | Recommended | Feedback Survey, Communication Artifact | Continuous | 2 | Yes |
-| Active Participation | `active-participation` | Art. 23, Art. 24 | Required | Incident Report, Feedback Survey | Continuous | 4 | Yes |
+| Active Participation | `active-participation` | Art. 23, Art. 30 | Required | Incident Report, Feedback Survey | Continuous | 4 | Yes |
 | Feedback Responsiveness | `feedback-responsiveness` | Art. 23 | Expected | Incident Report, Feedback Survey | As Needed | 3 | Yes |
 | Performance Measurement | `performance-measurement` | Art. 21(2)(f) | Required | Metric Report, Assessment Report, Effectiveness Review, Maturity Score Trends, Gap Analysis | Continuous | 5 | Yes |
 | Risk Driven Assessment | `risk-driven-assessment` | Art. 21(1), Art. 21(2) | Required | Assessment Report, Policy Document | Annual | 5 | Yes |
@@ -58,7 +58,7 @@ Report the overall score, met/gap per requirement, any not-assessed requirements
 
 **Cultural Relevance (Art. 21(2)(g), Art. 20(2)).** NIS2 Art. 20(2) requires management bodies to follow training and encourages regular employee training. Building a security culture where training is valued, not resented, supports this mandate.
 
-**Active Participation (Art. 23, Art. 24).** NIS2 requires robust incident reporting processes and encourages active participation in cybersecurity initiatives.
+**Active Participation (Art. 23, Art. 30).** NIS2 requires significant incidents to be reported and allows voluntary notification of other incidents, threats and near misses. Both depend on employees raising problems early.
 
 **Feedback Responsiveness (Art. 23).** Learning from incidents and addressing feedback is crucial for improving cybersecurity resilience under NIS2.
 

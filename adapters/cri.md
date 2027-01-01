@@ -1,9 +1,9 @@
-# Cyber Resilience Initiative (CRI)
+# CRI Profile (Cyber Risk Institute)
 
 Comprehensive mapping of SEAT outcomes to CRI Profile v2.1 requirements for financial institutions focusing on operational resilience and cyber risk management.
 
 **Version:** 2.1  
-**Adapter last updated:** 2025-01-27  
+**Adapter last updated:** 2027-01-01  
 **Official reference:** https://www.cisa.gov/cross-sector-cybersecurity-performance-goals  
 **Adapter id:** `cri`
 

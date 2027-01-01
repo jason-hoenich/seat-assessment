@@ -3,7 +3,7 @@
 Mapping of SEAT outcomes to MITRE ATT&CK tactics and techniques for adversary behavior analysis and defense planning.
 
 **Version:** v14.1  
-**Adapter last updated:** 2025-01-27  
+**Adapter last updated:** 2027-01-01  
 **Official reference:** https://attack.mitre.org/  
 **Adapter id:** `mitre-attack`
 
@@ -32,7 +32,7 @@ Report the overall score, met/gap per requirement, any not-assessed requirements
 | Executive Support | `executive-support` | TA0001 - Initial Access, TA0003 - Persistence | Required | Board Minutes, Policy Document | Annual | 5 | Yes |
 | Continuous Improvement | `continuous-improvement` | TA0011 - Command and Control, TA0009 - Collection | Expected | Assessment Report, Incident Report | Continuous | 4 | Yes |
 | Targeted Communication | `targeted-communication` | T1566 - Phishing, T1204 - User Execution | Required | Communication Artifact, Training Record, Curriculum Document | Continuous | 5 | Yes |
-| Cultural Relevance | `cultural-relevance` | T1534 - Internal Spearphishing, T1192 - Spearphishing Link | Expected | Communication Artifact, Feedback Survey | Continuous | 3 | Yes |
+| Cultural Relevance | `cultural-relevance` | T1534 - Internal Spearphishing, T1566.002 - Spearphishing Link | Expected | Communication Artifact, Feedback Survey | Continuous | 3 | Yes |
 | Active Participation | `active-participation` | T1078 - Valid Accounts, T1110 - Brute Force | Required | Incident Report, Feedback Survey | Continuous | 4 | Yes |
 | Feedback Responsiveness | `feedback-responsiveness` | T1190 - Exploit Public-Facing Application, T1133 - External Remote Services | Expected | Feedback Survey, Incident Report | As Needed | 3 | Yes |
 | Performance Measurement | `performance-measurement` | T1059 - Command and Scripting Interpreter, T1105 - Ingress Tool Transfer | Required | Metric Report, Assessment Report | Quarterly | 4 | Yes |
@@ -57,7 +57,7 @@ Report the overall score, met/gap per requirement, any not-assessed requirements
 
 **Targeted Communication (T1566 - Phishing, T1204 - User Execution).** Targeted communication directly counters phishing and user execution techniques by educating users about specific threats relevant to their roles and responsibilities.
 
-**Cultural Relevance (T1534 - Internal Spearphishing, T1192 - Spearphishing Link).** Cultural relevance helps defend against targeted spearphishing attacks by ensuring security messages resonate with diverse workforce segments and cultural contexts.
+**Cultural Relevance (T1534 - Internal Spearphishing, T1566.002 - Spearphishing Link).** Cultural relevance helps defend against targeted spearphishing attacks by ensuring security messages resonate with diverse workforce segments and cultural contexts.
 
 **Active Participation (T1078 - Valid Accounts, T1110 - Brute Force).** Active participation helps detect and prevent valid account abuse and brute force attacks through user reporting of suspicious activities and adherence to security practices.
 
