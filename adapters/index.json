@@ -4764,7 +4764,7 @@
       "name": "SOC 2",
       "description": "Mapping of SEAT outcomes to SOC 2 Trust Services Criteria (TSC) and Common Criteria (CC).",
       "version": "2017 TSC",
-      "lastUpdated": "2025-01-27",
+      "lastUpdated": "2027-01-01",
       "officialLink": "https://www.aicpa.org/interestareas/frc/assuranceadvisoryservices/aicpasoc2report",
       "file": "adapters/soc2.md",
       "mappings": [
@@ -4772,14 +4772,14 @@
           "seatOutcomeId": "strategic-alignment",
           "outcome": "Strategic Alignment",
           "pillar": "Strategy & Governance",
-          "frameworkRef": "CC3.1, CC9.1",
+          "frameworkRef": "CC3.1, CC3.2",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Assessment Report",
             "Policy Document"
           ],
           "cadence": "Annual",
-          "notes": "Aligning security awareness with overall risk management and organizational objectives through risk identification and assessment.",
+          "notes": "Clear objectives (CC3.1) and entity-wide risk identification (CC3.2) are what the awareness program should align to.",
           "weight": 5,
           "notAssessed": false
         },
@@ -4787,14 +4787,14 @@
           "seatOutcomeId": "governance-documentation",
           "outcome": "Governance Documentation",
           "pillar": "Strategy & Governance",
-          "frameworkRef": "CC2.1, CC5.1",
+          "frameworkRef": "CC5.3",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Policy Document",
             "Other"
           ],
           "cadence": "Annual",
-          "notes": "Formal documentation and regular review of program governance and controls to support internal control functioning.",
+          "notes": "Policies set what is expected and procedures put them into action, with periodic review. The awareness policy and program documents are that evidence for people-focused controls.",
           "weight": 4,
           "notAssessed": false
         },
@@ -4802,13 +4802,13 @@
           "seatOutcomeId": "executive-support",
           "outcome": "Executive Support",
           "pillar": "Strategy & Governance",
-          "frameworkRef": "CC1.2",
+          "frameworkRef": "CC1.1, CC1.2",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Board Minutes"
           ],
           "cadence": "Annual",
-          "notes": "Leadership commitment and oversight for the control environment, with board exercising independent oversight.",
+          "notes": "Management sets the tone at the top (CC1.1) and the board oversees internal control (CC1.2). Visible sponsorship of the awareness program is evidence of both.",
           "weight": 5,
           "notAssessed": false
         },
@@ -4816,14 +4816,14 @@
           "seatOutcomeId": "continuous-improvement",
           "outcome": "Continuous Improvement",
           "pillar": "Strategy & Governance",
-          "frameworkRef": "CC4.1, CC7.1",
+          "frameworkRef": "CC4.1, CC4.2",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Assessment Report",
             "Metric Report"
           ],
           "cadence": "Continuous",
-          "notes": "Regular assessment and adaptation of the program based on ongoing monitoring and evaluation findings.",
+          "notes": "Ongoing and separate evaluations check whether controls are working (CC4.1), and deficiencies are reported and tracked to correction (CC4.2).",
           "weight": 4,
           "notAssessed": false
         },
@@ -4839,7 +4839,7 @@
             "Curriculum Document"
           ],
           "cadence": "As Needed",
-          "notes": "Tailoring communications and training to specific roles and groups to improve security knowledge and behavior.",
+          "notes": "Internal communication should suit its timing, audience and nature, and includes information that improves security knowledge and awareness.",
           "weight": 4,
           "notAssessed": false
         },
@@ -4862,14 +4862,14 @@
           "seatOutcomeId": "active-participation",
           "outcome": "Active Participation",
           "pillar": "Engagement & Culture",
-          "frameworkRef": "CC2.2, CC7.2",
+          "frameworkRef": "CC2.2, CC7.3",
           "assuranceLevel": "Expected",
           "evidenceTypes": [
             "Incident Report",
             "Feedback Survey"
           ],
           "cadence": "Continuous",
-          "notes": "Encouraging and measuring active employee involvement in security initiatives, including modeling appropriate security behaviors.",
+          "notes": "Personnel are told how to report failures, incidents and concerns (CC2.2), and reported events are evaluated to decide whether they are incidents (CC7.3).",
           "weight": 3,
           "notAssessed": false
         },
@@ -4877,13 +4877,13 @@
           "seatOutcomeId": "feedback-responsiveness",
           "outcome": "Feedback Responsiveness",
           "pillar": "Engagement & Culture",
-          "frameworkRef": "CC4.1",
+          "frameworkRef": "CC2.2, CC4.2",
           "assuranceLevel": "Expected",
           "evidenceTypes": [
             "Feedback Survey"
           ],
           "cadence": "Quarterly",
-          "notes": "Establishing and acting on employee feedback channels to improve control effectiveness through ongoing evaluations.",
+          "notes": "Staff need channels to raise concerns (CC2.2), and deficiencies need to reach the people who can correct them (CC4.2).",
           "weight": 3,
           "notAssessed": false
         },
@@ -4891,14 +4891,14 @@
           "seatOutcomeId": "performance-measurement",
           "outcome": "Performance Measurement",
           "pillar": "Assessment & Metrics",
-          "frameworkRef": "CC4.1, CC7.1",
+          "frameworkRef": "CC4.1",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Metric Report",
             "Assessment Report"
           ],
           "cadence": "Quarterly",
-          "notes": "Tracking and reporting program effectiveness using KPIs and continuous monitoring procedures.",
+          "notes": "Ongoing and separate evaluations show whether controls, including awareness training, are present and functioning.",
           "weight": 4,
           "notAssessed": false
         },
@@ -4906,7 +4906,7 @@
           "seatOutcomeId": "risk-driven-assessment",
           "outcome": "Risk Driven Assessment",
           "pillar": "Assessment & Metrics",
-          "frameworkRef": "CC3.1, CC9.1",
+          "frameworkRef": "CC3.2, CC3.4",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Assessment Report",
@@ -4914,7 +4914,7 @@
             "Curriculum Document"
           ],
           "cadence": "Annual",
-          "notes": "Using risk assessments to guide awareness content and priorities through systematic risk identification and response.",
+          "notes": "Risks are identified and analyzed (CC3.2) and reassessed when the environment, technology or vendors change (CC3.4). Both should set awareness priorities.",
           "weight": 5,
           "notAssessed": false
         },
@@ -4922,14 +4922,14 @@
           "seatOutcomeId": "behavioral-impact",
           "outcome": "Behavioral Impact",
           "pillar": "Assessment & Metrics",
-          "frameworkRef": "CC2.2, CC7.2",
+          "frameworkRef": "CC2.2, CC4.1",
           "assuranceLevel": "Expected",
           "evidenceTypes": [
             "Simulation Results",
             "Incident Report"
           ],
           "cadence": "Quarterly",
-          "notes": "Assessing changes in employee security behaviors and their impact on security posture through training programs.",
+          "notes": "The awareness program is meant to model appropriate security behaviors (CC2.2). Evaluating whether behavior changed shows the control is functioning (CC4.1).",
           "weight": 3,
           "notAssessed": true
         },
@@ -4937,14 +4937,14 @@
           "seatOutcomeId": "relevant-tailored-training",
           "outcome": "Relevant Tailored Training",
           "pillar": "Training & Development",
-          "frameworkRef": "CC2.2",
+          "frameworkRef": "CC1.4, CC2.2",
           "assuranceLevel": "Required",
           "evidenceTypes": [
             "Curriculum Document",
             "Training Record"
           ],
           "cadence": "Annual",
-          "notes": "Training content is specific to roles and identified risks, tailored to improve security knowledge and behavior.",
+          "notes": "Training develops and maintains the competence each role needs (CC1.4), and the awareness program improves security knowledge for all personnel (CC2.2).",
           "weight": 4,
           "notAssessed": false
         },
@@ -4952,7 +4952,7 @@
           "seatOutcomeId": "effective-learning-methods",
           "outcome": "Effective Learning Methods",
           "pillar": "Training & Development",
-          "frameworkRef": "CC2.2",
+          "frameworkRef": "CC1.4, CC2.2",
           "assuranceLevel": "Expected",
           "evidenceTypes": [
             "Training Record",
@@ -4960,7 +4960,7 @@
             "Feedback Survey"
           ],
           "cadence": "As Needed",
-          "notes": "Utilizing engaging and practical training approaches that demonstrate effectiveness in improving security behaviors.",
+          "notes": "Competence is evaluated and shortcomings are addressed (CC1.4), so training methods need to produce knowledge people retain and use (CC2.2).",
           "weight": 3,
           "notAssessed": false
         },
@@ -4974,7 +4974,7 @@
             "Communication Artifact"
           ],
           "cadence": "Continuous",
-          "notes": "Ensuring training is available and understandable to all relevant personnel through comprehensive awareness programs.",
+          "notes": "Required information must enable all personnel to understand and carry out their responsibilities, so training has to reach everyone in a form they can use.",
           "weight": 3,
           "notAssessed": false
         },
@@ -4988,7 +4988,7 @@
             "Training Record"
           ],
           "cadence": "Annual",
-          "notes": "Optimizing training delivery for behavioral impact and knowledge retention, while meeting program requirements.",
+          "notes": "The method of communication should consider timing, audience and the nature of the information, which supports varied delivery formats.",
           "weight": 4,
           "notAssessed": false
         },
@@ -4996,13 +4996,13 @@
           "seatOutcomeId": "integrated-training-lifecycle",
           "outcome": "Integrated Training Lifecycle",
           "pillar": "Training & Development",
-          "frameworkRef": "CC2.2",
+          "frameworkRef": "CC1.4, CC2.2",
           "assuranceLevel": "Expected",
           "evidenceTypes": [
             "Training Record"
           ],
           "cadence": "Onboarding",
-          "notes": "Embedding training into employee lifecycle from onboarding through ongoing professional development.",
+          "notes": "Continuing training maintains competence (CC1.4), and people are told about their responsibilities and any changes to them (CC2.2), from onboarding through role changes.",
           "weight": 4,
           "notAssessed": false
         }

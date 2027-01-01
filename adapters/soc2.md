@@ -3,7 +3,7 @@
 Mapping of SEAT outcomes to SOC 2 Trust Services Criteria (TSC) and Common Criteria (CC).
 
 **Version:** 2017 TSC  
-**Adapter last updated:** 2025-01-27  
+**Adapter last updated:** 2027-01-01  
 **Official reference:** https://www.aicpa.org/interestareas/frc/assuranceadvisoryservices/aicpasoc2report  
 **Adapter id:** `soc2`
 
@@ -27,56 +27,56 @@ Report the overall score, met/gap per requirement, any not-assessed requirements
 
 | SEAT outcome | Outcome id | Framework reference | Assurance | Evidence expected | Cadence | Weight | Scored |
 |---|---|---|---|---|---|---|---|
-| Strategic Alignment | `strategic-alignment` | CC3.1, CC9.1 | Required | Assessment Report, Policy Document | Annual | 5 | Yes |
-| Governance Documentation | `governance-documentation` | CC2.1, CC5.1 | Required | Policy Document, Other | Annual | 4 | Yes |
-| Executive Support | `executive-support` | CC1.2 | Required | Board Minutes | Annual | 5 | Yes |
-| Continuous Improvement | `continuous-improvement` | CC4.1, CC7.1 | Required | Assessment Report, Metric Report | Continuous | 4 | Yes |
+| Strategic Alignment | `strategic-alignment` | CC3.1, CC3.2 | Required | Assessment Report, Policy Document | Annual | 5 | Yes |
+| Governance Documentation | `governance-documentation` | CC5.3 | Required | Policy Document, Other | Annual | 4 | Yes |
+| Executive Support | `executive-support` | CC1.1, CC1.2 | Required | Board Minutes | Annual | 5 | Yes |
+| Continuous Improvement | `continuous-improvement` | CC4.1, CC4.2 | Required | Assessment Report, Metric Report | Continuous | 4 | Yes |
 | Targeted Communication | `targeted-communication` | CC2.2 | Required | Communication Artifact, Training Record, Curriculum Document | As Needed | 4 | Yes |
 | Cultural Relevance | `cultural-relevance` | CC1.1 | Recommended | Feedback Survey, Communication Artifact | Continuous | 2 | Yes |
-| Active Participation | `active-participation` | CC2.2, CC7.2 | Expected | Incident Report, Feedback Survey | Continuous | 3 | Yes |
-| Feedback Responsiveness | `feedback-responsiveness` | CC4.1 | Expected | Feedback Survey | Quarterly | 3 | Yes |
-| Performance Measurement | `performance-measurement` | CC4.1, CC7.1 | Required | Metric Report, Assessment Report | Quarterly | 4 | Yes |
-| Risk Driven Assessment | `risk-driven-assessment` | CC3.1, CC9.1 | Required | Assessment Report, Policy Document, Curriculum Document | Annual | 5 | Yes |
-| Behavioral Impact | `behavioral-impact` | CC2.2, CC7.2 | Expected | Simulation Results, Incident Report | Quarterly | 3 | **Not assessed** |
-| Relevant Tailored Training | `relevant-tailored-training` | CC2.2 | Required | Curriculum Document, Training Record | Annual | 4 | Yes |
-| Effective Learning Methods | `effective-learning-methods` | CC2.2 | Expected | Training Record, Simulation Results, Feedback Survey | As Needed | 3 | Yes |
+| Active Participation | `active-participation` | CC2.2, CC7.3 | Expected | Incident Report, Feedback Survey | Continuous | 3 | Yes |
+| Feedback Responsiveness | `feedback-responsiveness` | CC2.2, CC4.2 | Expected | Feedback Survey | Quarterly | 3 | Yes |
+| Performance Measurement | `performance-measurement` | CC4.1 | Required | Metric Report, Assessment Report | Quarterly | 4 | Yes |
+| Risk Driven Assessment | `risk-driven-assessment` | CC3.2, CC3.4 | Required | Assessment Report, Policy Document, Curriculum Document | Annual | 5 | Yes |
+| Behavioral Impact | `behavioral-impact` | CC2.2, CC4.1 | Expected | Simulation Results, Incident Report | Quarterly | 3 | **Not assessed** |
+| Relevant Tailored Training | `relevant-tailored-training` | CC1.4, CC2.2 | Required | Curriculum Document, Training Record | Annual | 4 | Yes |
+| Effective Learning Methods | `effective-learning-methods` | CC1.4, CC2.2 | Expected | Training Record, Simulation Results, Feedback Survey | As Needed | 3 | Yes |
 | Accessible Inclusive Training | `accessible-inclusive-training` | CC2.2 | Required | Communication Artifact | Continuous | 3 | Yes |
 | Flexible Effective Delivery | `flexible-effective-delivery` | CC2.2 | Expected | Training Record | Annual | 4 | Yes |
-| Integrated Training Lifecycle | `integrated-training-lifecycle` | CC2.2 | Expected | Training Record | Onboarding | 4 | Yes |
+| Integrated Training Lifecycle | `integrated-training-lifecycle` | CC1.4, CC2.2 | Expected | Training Record | Onboarding | 4 | Yes |
 
 ## Mapping notes
 
-**Strategic Alignment (CC3.1, CC9.1).** Aligning security awareness with overall risk management and organizational objectives through risk identification and assessment.
+**Strategic Alignment (CC3.1, CC3.2).** Clear objectives (CC3.1) and entity-wide risk identification (CC3.2) are what the awareness program should align to.
 
-**Governance Documentation (CC2.1, CC5.1).** Formal documentation and regular review of program governance and controls to support internal control functioning.
+**Governance Documentation (CC5.3).** Policies set what is expected and procedures put them into action, with periodic review. The awareness policy and program documents are that evidence for people-focused controls.
 
-**Executive Support (CC1.2).** Leadership commitment and oversight for the control environment, with board exercising independent oversight.
+**Executive Support (CC1.1, CC1.2).** Management sets the tone at the top (CC1.1) and the board oversees internal control (CC1.2). Visible sponsorship of the awareness program is evidence of both.
 
-**Continuous Improvement (CC4.1, CC7.1).** Regular assessment and adaptation of the program based on ongoing monitoring and evaluation findings.
+**Continuous Improvement (CC4.1, CC4.2).** Ongoing and separate evaluations check whether controls are working (CC4.1), and deficiencies are reported and tracked to correction (CC4.2).
 
-**Targeted Communication (CC2.2).** Tailoring communications and training to specific roles and groups to improve security knowledge and behavior.
+**Targeted Communication (CC2.2).** Internal communication should suit its timing, audience and nature, and includes information that improves security knowledge and awareness.
 
 **Cultural Relevance (CC1.1).** Fostering a security-aware culture that aligns with organizational values and commitment to integrity.
 
-**Active Participation (CC2.2, CC7.2).** Encouraging and measuring active employee involvement in security initiatives, including modeling appropriate security behaviors.
+**Active Participation (CC2.2, CC7.3).** Personnel are told how to report failures, incidents and concerns (CC2.2), and reported events are evaluated to decide whether they are incidents (CC7.3).
 
-**Feedback Responsiveness (CC4.1).** Establishing and acting on employee feedback channels to improve control effectiveness through ongoing evaluations.
+**Feedback Responsiveness (CC2.2, CC4.2).** Staff need channels to raise concerns (CC2.2), and deficiencies need to reach the people who can correct them (CC4.2).
 
-**Performance Measurement (CC4.1, CC7.1).** Tracking and reporting program effectiveness using KPIs and continuous monitoring procedures.
+**Performance Measurement (CC4.1).** Ongoing and separate evaluations show whether controls, including awareness training, are present and functioning.
 
-**Risk Driven Assessment (CC3.1, CC9.1).** Using risk assessments to guide awareness content and priorities through systematic risk identification and response.
+**Risk Driven Assessment (CC3.2, CC3.4).** Risks are identified and analyzed (CC3.2) and reassessed when the environment, technology or vendors change (CC3.4). Both should set awareness priorities.
 
-**Behavioral Impact (CC2.2, CC7.2).** Assessing changes in employee security behaviors and their impact on security posture through training programs.
+**Behavioral Impact (CC2.2, CC4.1).** The awareness program is meant to model appropriate security behaviors (CC2.2). Evaluating whether behavior changed shows the control is functioning (CC4.1).
 
-**Relevant Tailored Training (CC2.2).** Training content is specific to roles and identified risks, tailored to improve security knowledge and behavior.
+**Relevant Tailored Training (CC1.4, CC2.2).** Training develops and maintains the competence each role needs (CC1.4), and the awareness program improves security knowledge for all personnel (CC2.2).
 
-**Effective Learning Methods (CC2.2).** Utilizing engaging and practical training approaches that demonstrate effectiveness in improving security behaviors.
+**Effective Learning Methods (CC1.4, CC2.2).** Competence is evaluated and shortcomings are addressed (CC1.4), so training methods need to produce knowledge people retain and use (CC2.2).
 
-**Accessible Inclusive Training (CC2.2).** Ensuring training is available and understandable to all relevant personnel through comprehensive awareness programs.
+**Accessible Inclusive Training (CC2.2).** Required information must enable all personnel to understand and carry out their responsibilities, so training has to reach everyone in a form they can use.
 
-**Flexible Effective Delivery (CC2.2).** Optimizing training delivery for behavioral impact and knowledge retention, while meeting program requirements.
+**Flexible Effective Delivery (CC2.2).** The method of communication should consider timing, audience and the nature of the information, which supports varied delivery formats.
 
-**Integrated Training Lifecycle (CC2.2).** Embedding training into employee lifecycle from onboarding through ongoing professional development.
+**Integrated Training Lifecycle (CC1.4, CC2.2).** Continuing training maintains competence (CC1.4), and people are told about their responsibilities and any changes to them (CC2.2), from onboarding through role changes.
 
 ---
 
