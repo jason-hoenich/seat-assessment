@@ -2,10 +2,14 @@
 
 Mapping of SEAT outcomes to SOC 2 Trust Services Criteria (TSC) and Common Criteria (CC).
 
-**Version:** 2017 TSC  
+**Version:** 2017 TSC (2022 points of focus)  
 **Adapter last updated:** 2027-01-01  
-**Official reference:** https://www.aicpa.org/interestareas/frc/assuranceadvisoryservices/aicpasoc2report  
+**Official reference:** https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022  
 **Adapter id:** `soc2`
+
+## Basis of these results
+
+**A SEAT judgment of how your awareness program supports SOC 2, not an audit result. SOC 2 does not prescribe these practices. Required, Expected and Recommended are SEAT's own levels, so a gap marks where to strengthen your evidence. Your auditor decides whether a criterion is met.** State this before showing any score.
 
 ## How an assistant applies this adapter
 

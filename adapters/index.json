@@ -22,7 +22,7 @@
       "description": "Comprehensive mapping of SEAT outcomes to CRI Profile v2.1 requirements for financial institutions focusing on operational resilience and cyber risk management.",
       "version": "2.1",
       "lastUpdated": "2027-01-01",
-      "officialLink": "https://www.cisa.gov/cross-sector-cybersecurity-performance-goals",
+      "officialLink": "https://cyberriskinstitute.org/the-profile/",
       "file": "adapters/cri.md",
       "mappings": [
         {
@@ -4763,9 +4763,9 @@
       "id": "soc2",
       "name": "SOC 2",
       "description": "Mapping of SEAT outcomes to SOC 2 Trust Services Criteria (TSC) and Common Criteria (CC).",
-      "version": "2017 TSC",
+      "version": "2017 TSC (2022 points of focus)",
       "lastUpdated": "2027-01-01",
-      "officialLink": "https://www.aicpa.org/interestareas/frc/assuranceadvisoryservices/aicpasoc2report",
+      "officialLink": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
       "file": "adapters/soc2.md",
       "mappings": [
         {
@@ -5006,7 +5006,8 @@
           "weight": 4,
           "notAssessed": false
         }
-      ]
+      ],
+      "basis": "A SEAT judgment of how your awareness program supports SOC 2, not an audit result. SOC 2 does not prescribe these practices. Required, Expected and Recommended are SEAT's own levels, so a gap marks where to strengthen your evidence. Your auditor decides whether a criterion is met."
     },
     {
       "id": "hipaa",

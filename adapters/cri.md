@@ -4,7 +4,7 @@ Comprehensive mapping of SEAT outcomes to CRI Profile v2.1 requirements for fina
 
 **Version:** 2.1  
 **Adapter last updated:** 2027-01-01  
-**Official reference:** https://www.cisa.gov/cross-sector-cybersecurity-performance-goals  
+**Official reference:** https://cyberriskinstitute.org/the-profile/  
 **Adapter id:** `cri`
 
 ## How an assistant applies this adapter
